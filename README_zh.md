@@ -56,11 +56,12 @@ README.md
 README_zh.md
 ```
 
-仓库的 `data/` 目录包含以下三个文件。
+仓库的 `data/` 目录包含以下四个数据文件。
 
 | 文件 | 内容 |
 |---|---|
 | [swgdrug_830_index.csv](data/swgdrug_830_index.csv) | 830 条 SWGDRUG 记录的名称、SMILES 和化学形态标签。索引中不含光谱数组。 |
+| [swgdrug_830_form_audit.csv](data/swgdrug_830_form_audit.csv) | 实验 3 使用的记录标识、化学形态分组及 21 类官能团计数。 |
 | [exp_ftir_snapshots.csv](data/exp_ftir_snapshots.csv) | 同一次反应实验的 28 条原位 FTIR 时序谱，供实验 4 使用。 |
 | [100_xps_digitized.parquet](data/100_xps_digitized.parquet) | 100 条外部数字化光谱及对应的分子结构和官能团标签。 |
 
@@ -118,11 +119,11 @@ cp zenode/swgdrug/smiles_result.txt     scripts/swgdrug_data_process/
 
 | 实验 | 所需输入 | 运行命令 |
 |---|---|---|
-| [3 · SWGDRUG 分组微调](scripts/exp3_salt_nonsalt_finetune/README.md) | 五折基础模型，另需在 `data/` 下准备 `swgdrug_all830.parquet` 和 `swgdrug_830_form_audit.csv`，两份文件中的 `sample_id` 须逐行一致。 | `uv run bash scripts/exp3_salt_nonsalt_finetune/run_lr_sweep.sh` |
+| [3 · SWGDRUG 分组微调](scripts/exp3_salt_nonsalt_finetune/README.md) | 五折基础模型及仓库内的审计表。从 [SWGDRUG 官网](https://swgdrug.org/ir.htm) 获取光谱后，按审计表行序在本地准备 `data/swgdrug_all830.parquet`。 | `uv run bash scripts/exp3_salt_nonsalt_finetune/run_lr_sweep.sh` |
 | [4 · 混合谱与溶剂干扰](scripts/exp4_snapshot_mixture/README.md) | 五折基础模型、模型清单及 28 条原位 FTIR 反应实验谱。先运行 `scripts/exp_process/` 中的 MCR-ALS 笔记本，生成 `resolved_solute_spectra.csv`。 | `uv run python scripts/exp4_snapshot_mixture/predict_snapshot_mixture.py` |
 | [5 · 多重度 t-SNE 分析](scripts/exp5_multiplicity_tsne/README.md) | 仅需 `data/test.parquet`。使用 `main_test` 中的 7,066 条实测谱及 `ckan_specnet/regions.py` 中的波段。 | `uv run python scripts/exp5_multiplicity_tsne/run.py` |
 
-实验 3 在盐型和非盐型两组中分别比较四种学习率。SWGDRUG 数据处理笔记本无法直接生成化学形态审计表。实验 4 比较去除甲醇前后模型对混合谱的直接预测结果。实验 5 将七行主图与质心轴统计分开保存，运行 `uv run python scripts/exp5_multiplicity_tsne/run.py --show-overlap` 可查看质心距离和重叠率。图中 Top F1 和 QWK 引自论文表 6。
+实验 3 在盐型和非盐型两组中分别比较四种学习率。实验 4 比较去除甲醇前后模型对混合谱的直接预测结果。实验 5 将七行主图与质心轴统计分开保存，运行 `uv run python scripts/exp5_multiplicity_tsne/run.py --show-overlap` 可查看质心距离和重叠率。图中 Top F1 和 QWK 引自论文表 6。
 
 ## 五、模型评估
 

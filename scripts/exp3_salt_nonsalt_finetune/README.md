@@ -34,9 +34,18 @@ The defaults are:
 | chemical-form audit | `data/swgdrug_830_form_audit.csv` |
 | SWGDRUG name / SMILES / label index | `data/swgdrug_830_index.csv` |
 
-Use `--base-dir`, `--swg` and `--audit` to point to other locations. The SWGDRUG
-ATR parquet and form-audit CSV are the files used by the paper's review analysis
-(`swgdrug_all830.parquet` and `swgdrug_830_form_audit.csv`).
+Use `--base-dir`, `--swg` and `--audit` to point to other locations.
+The [audit CSV](../../data/swgdrug_830_form_audit.csv) contains the study's
+chemical-form assignments and 21 functional-group counts, with one row per
+retained spectrum. It contains no spectral intensities.
+
+Obtain the JCAMP files directly from the [SWGDRUG IR Spectral Library, version 3.1](https://swgdrug.org/ir.htm)
+(May 15, 2024). Use the SWGDRUG processing notebook to interpolate the spectra
+to 552–3842 cm⁻¹ at 2 cm⁻¹ intervals. Prepare the local Parquet file with
+`sample_id` and `spectrum` (1,646 values in ascending wavenumber order).
+Keep the 830 retained records in the audit's `row_id` order. Six names occur
+twice, so preserve both occurrences and avoid a many-to-many join on name.
+The fine-tuning script checks the order of `sample_id` against the audit.
 
 ## Commands
 

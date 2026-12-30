@@ -54,11 +54,12 @@ README.md
 README_zh.md
 ```
 
-The repository includes three files in `data/`:
+The repository includes four data files in `data/`:
 
 | File | Contents |
 |---|---|
 | [swgdrug_830_index.csv](data/swgdrug_830_index.csv) | Names, SMILES and chemical-form labels for 830 SWGDRUG records. The index contains no spectral arrays. |
+| [swgdrug_830_form_audit.csv](data/swgdrug_830_form_audit.csv) | Record identifiers, chemical-form assignments and counts for 21 functional groups in experiment 3. |
 | [exp_ftir_snapshots.csv](data/exp_ftir_snapshots.csv) | 28 time-resolved FTIR spectra from one reaction experiment, used in experiment 4. |
 | [100_xps_digitized.parquet](data/100_xps_digitized.parquet) | 100 external digitized spectra with structures and functional-group labels. |
 
@@ -116,11 +117,11 @@ Run these independent experiments from the repository root after `uv sync`. Each
 
 | Experiment | Required inputs | Command |
 |---|---|---|
-| [3 · SWGDRUG fine-tuning](scripts/exp3_salt_nonsalt_finetune/README.md) | Five base folds and two additional files in `data/` named `swgdrug_all830.parquet` and `swgdrug_830_form_audit.csv`. Their `sample_id` columns must match in order. | `uv run bash scripts/exp3_salt_nonsalt_finetune/run_lr_sweep.sh` |
+| [3 · SWGDRUG fine-tuning](scripts/exp3_salt_nonsalt_finetune/README.md) | Five base folds and the included audit CSV. Prepare `data/swgdrug_all830.parquet` locally from the [SWGDRUG IR library](https://swgdrug.org/ir.htm) in the same row order as the audit. | `uv run bash scripts/exp3_salt_nonsalt_finetune/run_lr_sweep.sh` |
 | [4 · Mixture stress test](scripts/exp4_snapshot_mixture/README.md) | Five base folds, manifest and 28 experimental FTIR spectra. Run the MCR-ALS notebook in `scripts/exp_process/` first to generate `resolved_solute_spectra.csv`. | `uv run python scripts/exp4_snapshot_mixture/predict_snapshot_mixture.py` |
 | [5 · Multiplicity t-SNE](scripts/exp5_multiplicity_tsne/README.md) | Only `data/test.parquet`. Uses 7,066 measured spectra from `main_test` and the bands in `ckan_specnet/regions.py`. | `uv run python scripts/exp5_multiplicity_tsne/run.py` |
 
-Experiment 3 runs four learning rates for each chemical form. The SWGDRUG notebook alone does not generate the chemical-form audit. Experiment 4 compares direct predictions before and after methanol removal. Experiment 5 saves the seven-row figure and centroid-axis statistics separately. To inspect the saved distances and overlaps, run `uv run python scripts/exp5_multiplicity_tsne/run.py --show-overlap`. The displayed Top F1 and QWK come from Table 6.
+Experiment 3 runs four learning rates for each chemical form. Experiment 4 compares direct predictions before and after methanol removal. Experiment 5 saves the seven-row figure and centroid-axis statistics separately. To inspect the saved distances and overlaps, run `uv run python scripts/exp5_multiplicity_tsne/run.py --show-overlap`. The displayed Top F1 and QWK come from Table 6.
 
 ## Evaluation
 

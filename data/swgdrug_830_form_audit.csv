@@ -1,0 +1,831 @@
+row_id,sample_id,compound_name,chemical_form,alkane,alkene,alkyne,aromatics,esters,ketones,ortho,meta,para,alkyl_halides,alcohols,ether,amines,carbonyl_oxygen,aldehydes,acyl_halides,amides,nitriles,nitro,isocyanate,isothiocyanate
+1,Cyclopropyl Fentanyl HCl,Cyclopropyl Fentanyl HCl,Salt,11,0,0,12,0,0,0,0,2,0,0,0,1,0,0,0,1,0,0,0,0
+2,Flunitrazepam,Flunitrazepam,Non-salt,2,0,0,12,0,0,2,1,2,1,0,0,1,0,0,0,1,0,1,0,0
+3,"3,4-methylenedioxy-N-benzylcathinone HCl","3,4-methylenedioxy-N-benzylcathinone HCl",Salt,4,0,0,12,0,1,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+4,"6-(2-Aminopropyl)-2,3-Dihydrobenzofuran HCl","6-(2-Aminopropyl)-2,3-Dihydrobenzofuran HCl",Salt,5,0,0,6,0,0,1,1,2,0,0,1,1,0,0,0,0,0,0,0,0
+5,Flunitazene HCl,Flunitazene HCl,Salt,7,0,0,13,0,0,1,0,2,1,0,0,2,0,0,0,0,0,1,0,0
+6,Acetyl norfentanyl HCl,Acetyl norfentanyl HCl,Salt,6,0,0,6,0,0,6,6,6,0,0,0,1,0,0,0,1,0,0,0,0
+7,epi-testosterone,epi-testosterone,Non-salt,17,1,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+8,4'-Methyl acetyl fentanyl HCl,4'-Methyl acetyl fentanyl HCl,Unresolved,9,0,0,12,0,0,6,6,8,0,0,0,1,0,0,0,1,0,0,0,0
+9,FUB-JWH-018,FUB-JWH-018,Non-salt,1,0,0,24,0,1,0,1,3,1,0,0,0,0,0,0,0,0,0,0,0
+10,TFMPP monohydrochloride,TFMPP monohydrochloride,Salt,5,0,0,6,0,0,0,1,0,3,0,0,2,0,0,0,0,0,0,0,0
+11,Sucrose,Sucrose,Non-salt,12,0,0,0,0,0,0,0,0,0,8,3,0,0,0,0,0,0,0,0,0
+12,MDP2P,MDP2P,Non-salt,3,0,0,6,0,1,1,1,2,0,0,2,0,0,0,0,0,0,0,0,0
+13,Desoxymethyltestosterone,Desoxymethyltestosterone,Non-salt,18,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+14,Phenmetrazine HCl,Phenmetrazine HCl,Salt,5,0,0,6,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0
+15,4-Fluoroethcathinone HCl,4-Fluoroethcathinone HCl,Salt,4,0,0,6,0,1,0,0,2,1,0,0,1,0,0,0,0,0,0,0,0
+16,Phenethyl 4-ANPP HCl,Phenethyl 4-ANPP HCl,Salt,9,0,0,18,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0
+17,meta-Fluoroisobutyryl fentanyl HCl,meta-Fluoroisobutyryl fentanyl HCl,Salt,10,0,0,12,0,0,0,1,0,1,0,0,1,0,0,0,1,0,0,0,0
+18,alpha-PVT HCl,alpha-PVT HCl,Unresolved,8,0,0,4,0,1,0,1,1,1,0,0,1,0,0,0,0,0,0,0,0
+19,2-MAPB HCl,2-MAPB HCl,Salt,4,0,0,8,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+20,25I-NBOMe Base,25I-NBOMe Base,Non-salt,6,0,0,12,0,0,3,2,4,1,0,3,1,0,0,0,0,0,0,0,0
+21,FUB-144,FUB-144,Non-salt,8,0,0,14,0,1,0,1,3,1,0,0,0,0,0,0,0,0,0,0,0
+22,25E-NBOMe HCl,25E-NBOMe HCl,Salt,8,0,0,12,0,0,3,2,4,0,0,3,1,0,0,0,0,0,0,0,0
+23,N-Methyl-1-(6-Methylpyridin-2-yl)propan-2-amine HCl,N-Methyl-1-(6-Methylpyridin-2-yl)propan-2-amine HCl,Unresolved,5,0,0,5,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0
+24,5-Fluoro-ADBICA,5-Fluoro-ADBICA,Non-salt,10,0,0,8,0,0,0,1,1,1,2,0,0,0,0,0,0,0,0,0,0
+25,Methylphenidate HCl,Methylphenidate HCl,Salt,7,0,0,6,1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0
+26,Methyldienolone,Methyldienolone,Non-salt,14,2,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+27,W-18,W-18,Non-salt,4,0,0,6,0,0,6,6,6,1,0,0,1,0,0,0,0,0,0,0,0
+28,4-Methoxy PCP HCl,4-Methoxy PCP HCl,Salt,12,0,0,6,0,0,0,0,2,0,0,1,1,0,0,0,0,0,0,0,0
+29,para-Methoxy furanyl fentanyl HCl,para-Methoxy furanyl fentanyl HCl,Salt,8,0,0,16,0,0,0,0,2,0,0,1,1,0,0,0,1,0,0,0,0
+30,dl-N-Methylephedrine HCl,dl-N-Methylephedrine HCl,Salt,5,0,0,6,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0
+31,"A-836,339","A-836,339",Non-salt,12,0,0,3,0,0,2,1,1,0,0,1,0,0,0,0,0,0,0,0,0
+32,"4-Acetoxy-N,N-Diisopropyltryptamine acetate","4-Acetoxy-N,N-Diisopropyltryptamine acetate",Unresolved,9,0,0,8,1,0,0,1,0,0,0,0,1,1,0,0,0,0,0,0,0
+33,Clobenzorex HCl,Clobenzorex HCl,Salt,4,0,0,12,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0
+34,"3,4-methylenedioxyamphetamine HCl","3,4-methylenedioxyamphetamine HCl",Salt,7,0,0,6,0,0,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+35,Oxazepam,Oxazepam,Non-salt,1,0,0,12,0,0,1,1,2,1,2,0,0,0,0,0,0,0,0,0,0
+36,Clonidine HCl,Clonidine HCl,Salt,2,0,0,6,0,0,2,1,0,2,0,0,2,0,0,0,0,0,0,0,0
+37,Trestolone Acetate,Trestolone Acetate,Non-salt,17,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+38,"d,l-Phenylpropanolamine HCl","d,l-Phenylpropanolamine HCl",Salt,3,0,0,6,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0
+39,5-Fluoro-MN-24,5-Fluoro-MN-24,Non-salt,5,0,0,18,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+40,d-Methamphetamine base,d-Methamphetamine base,Salt,4,0,0,6,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+41,4-Fluoroethylphenidate HCl,4-Fluoroethylphenidate HCl,Unresolved,8,0,0,6,1,0,0,0,2,1,0,0,1,1,0,0,0,0,0,0,0
+42,5-MeO-DALT Base,5-MeO-DALT Base,Non-salt,5,2,0,8,0,0,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0
+43,"(1R,2S)-(-)-Ephedrine HCl","(1R,2S)-(-)-Ephedrine HCl",Salt,4,0,0,6,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0
+44,"4-Chloro-N,N-dimethylcathinone HCl","4-Chloro-N,N-dimethylcathinone HCl",Salt,4,0,0,6,0,1,0,0,2,1,0,0,1,0,0,0,0,0,0,0,0
+45,D-Galactose,D-Galactose,Non-salt,11,0,0,0,0,0,0,0,0,0,8,2,0,0,1,0,0,0,0,0,0
+46,Thebaine,Thebaine,Non-salt,9,2,0,6,0,0,3,2,2,0,0,3,1,0,0,0,0,0,0,0,0
+47,25B-NBOH HCl,25B-NBOH HCl,Salt,5,0,0,12,0,0,3,2,4,1,1,2,1,0,0,0,0,0,0,0,0
+48,W-15,W-15,Non-salt,6,0,0,12,0,0,6,6,6,1,0,0,1,0,0,0,0,0,0,0,0
+49,4-Acetoxy-MIPT HCl,4-Acetoxy-MIPT HCl,Salt,7,0,0,8,1,0,0,1,0,0,0,0,1,1,0,0,0,0,0,0,0
+50,4-MA-NBOMe HCl,4-MA-NBOMe HCl,Salt,6,0,0,12,0,0,1,0,2,0,0,1,1,0,0,0,0,0,0,0,0
+51,Butalbital (lot #A6A),Butalbital (lot #A6A),Non-salt,6,1,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0
+52,Cannabigerolic Acid,Cannabigerolic Acid,Non-salt,11,2,0,6,0,0,4,4,4,0,3,0,0,1,0,0,0,0,0,0,0
+53,"2,4-Dimethylmethcathinone HCl","2,4-Dimethylmethcathinone HCl",Salt,5,0,0,6,0,1,1,1,2,0,0,0,1,0,0,0,0,0,0,0,0
+54,Oxymetholone,Oxymetholone,Non-salt,18,1,0,0,0,1,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0
+55,AM1248,AM1248,Non-salt,17,0,0,8,0,1,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0
+56,Mirtazapine,Mirtazapine,Non-salt,6,0,0,11,0,0,2,0,0,0,0,0,2,0,0,0,0,0,0,0,0
+57,meta-methyl furanyl fentanyl HCl,meta-methyl furanyl fentanyl HCl,Salt,8,0,0,16,0,0,0,1,0,0,0,0,1,0,0,0,1,0,0,0,0
+58,Lormetazepam,Lormetazepam,Non-salt,2,0,0,12,0,0,2,1,2,2,1,0,0,0,0,0,1,0,0,0,0
+59,4-Methyl pentedrone HCl,4-Methyl pentedrone HCl,Salt,6,0,0,6,0,1,0,0,2,0,0,0,1,0,0,0,0,0,0,0,0
+60,Cathine Base,Cathine Base,Non-salt,3,0,0,6,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0
+61,Cocaine HCl,Cocaine HCl,Salt,9,0,0,6,2,0,0,0,0,0,0,0,1,2,0,0,0,0,0,0,0
+62,4-(Trifluoromethyl) U-47700 HCl,4-(Trifluoromethyl) U-47700 HCl,Salt,10,0,0,6,0,0,0,0,2,3,0,0,1,0,0,0,1,0,0,0,0
+63,Fentanyl Carbamate,Fentanyl Carbamate,Non-salt,9,0,0,12,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0
+64,Lorcaserin HCl,Lorcaserin HCl,Salt,5,0,0,6,0,0,1,1,2,1,0,0,1,0,0,0,0,0,0,0,0
+65,Flubromazolam,Flubromazolam,Non-salt,2,0,0,14,0,0,4,2,5,2,0,0,0,0,0,0,0,0,0,0,0
+66,Sodium hydrogencarbonate,Sodium hydrogencarbonate,Special,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0
+67,Tetrahydrocannabivarin,Tetrahydrocannabivarin,Non-salt,11,1,0,6,0,0,2,3,2,0,1,1,0,0,0,0,0,0,0,0,0
+68,4-fluoro-ABUTINACA,4-fluoro-ABUTINACA,Non-salt,14,0,0,7,0,0,0,1,1,1,0,0,0,0,0,0,1,0,0,0,0
+69,Barbituric acid,Barbituric acid,Non-salt,1,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0
+70,Fenethylline HCl,Fenethylline HCl,Salt,7,0,0,11,0,0,0,1,2,0,0,0,1,0,0,0,0,0,0,0,0
+71,Bromazepam,Bromazepam,Non-salt,1,0,0,11,0,0,1,1,2,1,1,0,0,0,0,0,0,0,0,0,0
+72,AM-694,AM-694,Non-salt,5,0,0,14,0,1,1,1,1,2,0,0,0,0,0,0,0,0,0,0,0
+73,N-desethyletonitazene HCl,N-desethyletonitazene HCl,Unresolved,7,0,0,13,0,0,1,0,2,0,0,1,2,0,0,0,0,0,1,0,0
+74,d-Amphetamine phosphate dibasic,d-Amphetamine phosphate dibasic,Unresolved,3,0,0,6,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+75,3-Fluoro-ADB,3-Fluoro-ADB,Non-salt,11,0,0,7,1,0,0,1,1,1,0,0,0,1,0,0,1,0,0,0,0
+76,"2-(5-Methoxy-1-benzofuran-3-yl)-N,N-dimethylethanamine HCl","2-(5-Methoxy-1-benzofuran-3-yl)-N,N-dimethylethanamine HCl",Salt,5,0,0,8,0,0,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0
+77,Methylstenbolone,Methylstenbolone,Non-salt,18,1,0,0,0,1,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0
+78,TH-PVP HCl,TH-PVP HCl,Unresolved,12,0,0,6,0,1,1,1,2,0,0,0,1,0,0,0,0,0,0,0,0
+79,3-Methyl-N-Ethylcathinone HCl,3-Methyl-N-Ethylcathinone HCl,Salt,5,0,0,6,0,1,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0
+80,Norcocaine HCl,Norcocaine HCl,Salt,8,0,0,6,2,0,0,0,0,0,0,0,1,2,0,0,0,0,0,0,0
+81,U-48800 HCl,U-48800 HCl,Unresolved,10,0,0,6,0,0,1,1,2,2,0,0,1,0,0,0,1,0,0,0,0
+82,Phenacetin,Phenacetin,Non-salt,3,0,0,6,0,0,0,0,2,0,1,1,0,0,0,0,0,0,0,0,0
+83,"2,3-Methylenedioxymethcathinone HCl","2,3-Methylenedioxymethcathinone HCl",Salt,4,0,0,6,0,1,2,1,0,0,0,2,1,0,0,0,0,0,0,0,0
+84,4-Chloroethcathinone HCl,4-Chloroethcathinone HCl,Salt,4,0,0,6,0,1,0,0,2,1,0,0,1,0,0,0,0,0,0,0,0
+85,Procaine HCl,Procaine HCl,Salt,6,0,0,6,1,0,0,0,2,0,0,0,2,1,0,0,0,0,0,0,0
+86,"2,5-Dimethoxy-4-Chloro-amphetamine HCl","2,5-Dimethoxy-4-Chloro-amphetamine HCl",Salt,5,0,0,6,0,0,2,2,4,1,0,2,1,0,0,0,0,0,0,0,0
+87,Nicotinamide,Nicotinamide,Unresolved,5,0,0,5,0,0,0,1,0,0,4,1,0,0,0,0,0,0,0,0,0
+88,P2AP HCl,P2AP HCl,Salt,15,0,0,6,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+89,Flualprazolam,Flualprazolam,Non-salt,2,0,0,14,0,0,4,2,5,2,0,0,0,0,0,0,0,0,0,0,0
+90,ADB-FUBINACA,ADB-FUBINACA,Non-salt,6,0,0,13,0,0,0,1,3,1,1,0,0,0,0,0,1,0,0,0,0
+91,4-Methyl-N-Ethylcathinone HCl,4-Methyl-N-Ethylcathinone HCl,Salt,5,0,0,6,0,1,0,0,2,0,0,0,1,0,0,0,0,0,0,0,0
+92,Trenbolone Acetate,Trenbolone Acetate,Non-salt,12,3,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+93,4-Methoxy-PVP HCl,4-Methoxy-PVP HCl,Salt,9,0,0,6,0,1,0,0,2,0,0,1,1,0,0,0,0,0,0,0,0
+94,Dipyrone,Dipyrone,Unresolved,22,0,0,33,1,1,4,4,5,0,0,1,1,1,0,0,0,0,0,0,0
+95,Ibuprofen,Ibuprofen,Non-salt,6,0,0,6,0,0,0,0,2,0,1,0,0,1,0,0,0,0,0,0,0
+96,trans-Cinnamoylcocaine base,trans-Cinnamoylcocaine base,Non-salt,9,1,0,6,2,0,0,0,0,0,0,0,1,2,0,0,0,0,0,0,0
+97,Beta-Naphyrone HCl,Beta-Naphyrone HCl,Unresolved,8,0,0,10,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+98,Propylphenidate HCl,Propylphenidate HCl,Salt,9,0,0,6,1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0
+99,4-Hydroxy-N-methyl-N-ethyltryptamine base,4-Hydroxy-N-methyl-N-ethyltryptamine base,Non-salt,5,0,0,8,0,0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0
+100,(+)-Isolysergic acid diethylamide,(+)-Isolysergic acid diethylamide,Non-salt,9,1,0,8,0,0,0,1,0,0,0,0,1,0,0,0,1,0,0,0,0
+101,Antipyrine,Antipyrine,Non-salt,2,0,0,9,0,0,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+102,Phenylacetone,Phenylacetone,Non-salt,2,0,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+103,2C-T-7 HCl,2C-T-7 HCl,Salt,7,0,0,6,0,0,2,2,4,0,0,2,1,0,0,0,0,0,0,0,0
+104,Trendione,Trendione,Non-salt,10,3,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+105,para-Fluoro 3-furanyl fentanyl HCl,para-Fluoro 3-furanyl fentanyl HCl,Unresolved,7,0,0,16,0,0,0,0,2,1,0,0,1,0,0,0,1,0,0,0,0
+106,Hydrocodone bitartrate hemipentahydrate,Hydrocodone bitartrate hemipentahydrate,Salt,26,0,0,12,0,2,6,4,4,0,8,4,2,4,0,0,0,0,0,0,0
+107,Morphine HCl trihydrate,Morphine HCl trihydrate,Salt,9,1,0,6,0,0,3,2,2,0,2,1,1,0,0,0,0,0,0,0,0
+108,"3,4-Dichloromethylphenidate HCl","3,4-Dichloromethylphenidate HCl",Salt,7,0,0,6,1,0,1,1,2,2,0,0,1,1,0,0,0,0,0,0,0
+109,ADB-5Br-INACA,ADB-5Br-INACA,Non-salt,5,0,0,7,0,0,0,0,1,1,1,0,0,0,0,0,1,0,0,0,0
+110,Trenbolone Hexahydrobenzylcarbonate,Trenbolone Hexahydrobenzylcarbonate,Non-salt,18,3,0,0,0,1,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
+111,Lidocaine base,Lidocaine base,Non-salt,7,0,0,6,0,0,2,1,0,0,1,0,1,0,0,0,0,0,0,0,0
+112,Acetylcodeine HCl,Acetylcodeine HCl,Salt,11,1,0,6,1,0,3,2,2,0,0,2,1,1,0,0,0,0,0,0,0
+113,Tapentadol HCl,Tapentadol HCl,Salt,8,0,0,6,0,0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0
+114,STS-135,STS-135,Non-salt,19,0,0,0,0,0,0,0,0,0,3,1,0,0,1,0,0,0,0,0,0
+115,Doxepin HCl,Doxepin HCl,Salt,5,1,0,12,0,0,2,0,0,0,0,1,1,0,0,0,0,0,0,0,0
+116,4-hydroxy-MET Base,4-hydroxy-MET Base,Non-salt,5,0,0,8,0,0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0
+117,Eutylone HCl,Eutylone HCl,Salt,6,0,0,6,0,1,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+118,6alpha-Chloro testosterone,6alpha-Chloro testosterone,Non-salt,16,1,0,0,0,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0
+119,Metodesnitazene HCl,Metodesnitazene HCl,Salt,8,0,0,13,0,0,1,0,2,0,0,1,1,0,0,0,0,0,0,0,0
+120,"[S]-(+)-N,N-Dimethylamphetamine HCl-02)","[S]-(+)-N,N-Dimethylamphetamine HCl-02)",Salt,5,0,0,6,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+121,alpha-Ethyltryptamine,alpha-Ethyltryptamine,Non-salt,5,0,0,8,0,0,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0
+122,N-Butylamphetamine HCl,N-Butylamphetamine HCl,Unresolved,7,0,0,6,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+123,Carfentanil HCl (purity_  86%),Carfentanil HCl (purity_  86%),Salt,10,0,0,12,1,0,0,0,0,0,0,0,1,1,0,0,1,0,0,0,0
+124,Anastrozole,Anastrozole,Non-salt,7,0,0,8,0,0,0,3,0,0,0,0,0,0,0,0,0,2,0,0,0
+125,ADB-5'Br-BINACA,ADB-5'Br-BINACA,Non-salt,9,0,0,7,0,0,0,1,2,1,1,0,0,0,0,0,1,0,0,0,0
+126,trans-3-Methyl fentanyl HCl,trans-3-Methyl fentanyl HCl,Salt,10,0,0,12,0,0,1,1,0,2,0,0,1,0,0,0,1,0,0,0,0
+127,Oxandrolone,Oxandrolone,Non-salt,18,0,0,0,1,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0
+128,1-PCC,1-PCC,Non-salt,11,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0
+129,Phencyclidine base,Phencyclidine base,Salt,11,0,0,6,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+130,ortho-Methyl methoxyacetyl fentanyl HCl,ortho-Methyl methoxyacetyl fentanyl HCl,Salt,10,0,0,12,0,0,1,0,0,0,0,1,1,0,0,0,1,0,0,0,0
+131,O-Desmethyl-cis-tramadol HCl,O-Desmethyl-cis-tramadol HCl,Salt,9,0,0,6,0,0,0,1,0,0,2,0,1,0,0,0,0,0,0,0,0
+132,"5-Methoxy-N,N-dimethyltryptamine HCl","5-Methoxy-N,N-dimethyltryptamine HCl",Unresolved,7,0,0,8,0,0,1,0,1,0,0,1,1,0,0,0,0,0,0,0,0
+133,4-Chloromethcathinone HCl,4-Chloromethcathinone HCl,Salt,3,0,0,6,0,1,0,0,2,1,0,0,1,0,0,0,0,0,0,0,0
+134,4-Methoxy-N-methylcathinone HCl,4-Methoxy-N-methylcathinone HCl,Salt,4,0,0,6,0,1,0,0,2,0,0,1,1,0,0,0,0,0,0,0,0
+135,Phenylethylamine HCl,Phenylethylamine HCl,Salt,4,0,0,12,0,0,0,3,0,6,0,0,1,0,0,0,0,0,0,0,0
+136,alpha-PHP HCl,alpha-PHP HCl,Salt,9,0,0,6,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+137,cis-3-Methyl fentanyl HCl,cis-3-Methyl fentanyl HCl,Salt,10,0,0,12,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0
+138,E-FLEA HCl,E-FLEA HCl,Salt,6,0,0,6,0,0,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+139,"N-Methyl-3,4-Methylenedioxycathinone HCl","N-Methyl-3,4-Methylenedioxycathinone HCl",Salt,4,0,0,6,0,1,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+140,5-fluoro EDMB-PICA,5-fluoro EDMB-PICA,Non-salt,12,0,0,8,1,0,0,1,1,1,1,0,0,1,0,0,0,0,0,0,0
+141,JWH-073,JWH-073,Non-salt,3,0,0,18,0,1,0,1,1,0,1,0,0,1,0,0,0,0,0,0,0
+142,ortho-Methylacetyl fentanyl HCl,ortho-Methylacetyl fentanyl HCl,Salt,9,0,0,12,0,0,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0
+143,3-Furanyl fentanyl HCl,3-Furanyl fentanyl HCl,Unresolved,7,0,0,16,0,0,0,0,2,1,0,0,1,0,0,0,1,0,0,0,0
+144,Methocarbamol,Methocarbamol,Non-salt,4,0,0,6,0,0,1,0,0,0,2,3,0,0,0,0,0,0,0,0,0
+145,Methoxyacetyl fentanyl HCl,Methoxyacetyl fentanyl HCl,Salt,9,0,0,12,0,0,0,0,0,0,0,1,1,0,0,0,1,0,0,0,0
+146,FUB-PB-22,FUB-PB-22,Non-salt,1,0,0,23,1,0,0,1,3,1,0,0,0,1,0,0,0,0,0,0,0
+147,"3,4-methylenedioxyethylamphetamine HCl (MDEA)","3,4-methylenedioxyethylamphetamine HCl (MDEA)",Salt,6,0,0,6,0,0,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+148,"Lysergic acid N,N-methylpropylamide (LAMPA)","Lysergic acid N,N-methylpropylamide (LAMPA)",Non-salt,9,1,0,8,0,0,0,1,0,0,0,0,1,0,0,0,1,0,0,0,0
+149,N-Methylethylone HCl,N-Methylethylone HCl,Salt,6,0,0,6,0,1,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+150,"5-methoxy-N,N-Diisobutyltryptamine HCl","5-methoxy-N,N-Diisobutyltryptamine HCl",Unresolved,13,0,0,6,0,0,1,1,2,0,0,1,2,0,0,0,0,0,0,0,0
+151,Buphedrone HCl,Buphedrone HCl,Salt,4,0,0,6,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+152,3-Methyl fentanyl HCl,3-Methyl fentanyl HCl,Salt,10,0,0,12,0,0,1,1,0,2,0,0,1,0,0,0,1,0,0,0,0
+153,25C-NB4OMe HCl,25C-NB4OMe HCl,Salt,6,0,0,12,0,0,2,2,6,1,0,3,1,0,0,0,0,0,0,0,0
+154,Morphine sulfate pentahydrate,Morphine sulfate pentahydrate,Salt,18,2,0,12,0,0,6,4,4,0,4,2,2,0,0,0,0,0,0,0,0
+155,Tadalafil,Tadalafil,Non-salt,6,0,0,14,0,0,2,1,2,0,0,2,0,0,0,0,2,0,0,0,0
+156,Cathine HCl,Cathine HCl,Salt,3,0,0,6,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0
+157,Furanyl fentanyl HCl,Furanyl fentanyl HCl,Salt,7,0,0,16,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0
+158,4-ANPP,4-ANPP,Salt,9,0,0,18,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0
+159,"N-tert-Butyl-3,4-methylenedioxycathinone HCl","N-tert-Butyl-3,4-methylenedioxycathinone HCl",Salt,7,0,0,6,0,1,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+160,maleic acid,maleic acid,Non-salt,0,1,0,0,0,0,0,0,0,0,2,0,0,2,0,0,0,0,0,0,0
+161,4-Methyl-1-phenyl-2-(pyrrolidin-1-yl)pentan-1-one HCl,4-Methyl-1-phenyl-2-(pyrrolidin-1-yl)pentan-1-one HCl,Salt,9,0,0,6,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+162,5-APDB HCl,5-APDB HCl,Salt,5,0,0,6,0,0,1,1,2,0,0,1,1,0,0,0,0,0,0,0,0
+163,4-Methylbuphedrone HCl,4-Methylbuphedrone HCl,Unresolved,5,0,0,12,0,1,0,0,2,0,0,0,1,0,0,0,0,0,0,0,0
+164,AB-FUBINACA,AB-FUBINACA,Non-salt,5,0,0,13,0,0,0,1,3,1,1,0,0,0,0,0,1,0,0,0,0
+165,Despropionyl ortho-fluorofentanyl,Despropionyl ortho-fluorofentanyl,Non-salt,7,0,0,12,0,0,1,0,0,1,0,0,2,0,0,0,0,0,0,0,0
+166,"d,l-4-Bromo-2,5-dimethoxyamphetamine HCl","d,l-4-Bromo-2,5-dimethoxyamphetamine HCl",Salt,5,0,0,6,0,0,2,2,4,1,0,2,1,0,0,0,0,0,0,0,0
+167,"2,5-Dimethylmethcathinone HCl","2,5-Dimethylmethcathinone HCl",Salt,5,0,0,6,0,1,1,1,2,0,0,0,1,0,0,0,0,0,0,0,0
+168,3-(4-Ethylphenyl)-2-methylquinazolin-4(3H)-one HCl,3-(4-Ethylphenyl)-2-methylquinazolin-4(3H)-one HCl,Unresolved,2,0,0,14,0,0,2,1,4,2,0,0,0,0,0,0,0,0,0,0,0
+169,Fluoxymesterone,Fluoxymesterone,Non-salt,17,1,0,0,0,1,0,0,0,1,2,0,0,0,0,0,0,0,0,0,0
+170,"N-(1,4-dimethylpentyl)-3,4-DMA HCl","N-(1,4-dimethylpentyl)-3,4-DMA HCl",Salt,12,0,0,6,0,0,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+171,4-Chlorobutylcathinone HCl,4-Chlorobutylcathinone HCl,Unresolved,6,0,0,6,0,1,0,0,2,1,0,0,1,0,0,0,0,0,0,0,0
+172,2-Methyl AP-237 HCl,2-Methyl AP-237 HCl,Salt,9,1,0,6,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0
+173,25C-NB3OMe HCl,25C-NB3OMe HCl,Unresolved,6,0,0,12,0,0,2,3,4,1,0,3,1,0,0,0,0,0,0,0,0
+174,Deschloro-N-ethyl-ketamine HCl,Deschloro-N-ethyl-ketamine HCl,Salt,7,0,0,6,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+175,1P-LSD,1P-LSD,Non-salt,11,1,0,8,0,0,0,2,2,0,0,0,1,0,0,0,1,0,0,0,0
+176,POXP HCl,POXP HCl,Salt,10,0,0,6,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0
+177,doxylamine succinate,doxylamine succinate,Salt,8,0,0,11,0,0,0,0,0,0,2,1,1,2,0,0,0,0,0,0,0
+178,Trestolone,Trestolone,Non-salt,17,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+179,d-Ephedrine HCl,d-Ephedrine HCl,Unresolved,4,0,0,6,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0
+180,"N,N-Diethylcathinone HCl","N,N-Diethylcathinone HCl",Salt,7,0,0,6,0,1,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+181,2C-T-2 HCl,2C-T-2 HCl,Salt,6,0,0,6,0,0,2,2,4,0,0,2,1,0,0,0,0,0,0,0,0
+182,O6-Acetylmorphine base,O6-Acetylmorphine base,Non-salt,13,1,0,6,1,0,3,2,2,0,0,1,1,1,0,0,0,0,0,0,0
+183,Eutylone HCl,Eutylone HCl,Salt,6,0,0,6,0,1,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+184,Gabapentin,Gabapentin,Non-salt,8,0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0
+185,2-Methyl-4'-(methylthio)-2-morpholinopropiophenone,2-Methyl-4'-(methylthio)-2-morpholinopropiophenone,Non-salt,8,0,0,6,0,1,0,0,2,0,0,1,1,0,0,0,0,0,0,0,0
+186,AH-7921,AH-7921,Salt,9,0,0,6,0,0,1,1,2,2,1,0,1,0,0,0,0,0,0,0,0
+187,"3,4-Dimethylmethcathinone HCl","3,4-Dimethylmethcathinone HCl",Unresolved,5,0,0,6,0,1,1,1,2,0,0,0,1,0,0,0,0,0,0,0,0
+188,Clomiphene citrate,Clomiphene citrate,Salt,10,1,0,24,0,0,0,0,4,1,4,1,1,3,0,0,0,0,0,0,0
+189,2-Aminoindan HCl,2-Aminoindan HCl,Salt,3,0,0,6,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+190,3-(3-Ethylphenyl)-2-methylquinazolin-4(3H)-one HCl,3-(3-Ethylphenyl)-2-methylquinazolin-4(3H)-one HCl,Unresolved,2,0,0,14,0,0,2,1,4,2,0,0,0,0,0,0,0,0,0,0,0
+191,Despropionyl para-fluorofentanyl,Despropionyl para-fluorofentanyl,Non-salt,7,0,0,12,0,0,0,0,2,1,0,0,2,0,0,0,0,0,0,0,0
+192,Tropacocaine HCl,Tropacocaine HCl,Salt,8,0,0,6,1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0
+193,JWH-081,JWH-081,Non-salt,6,0,0,18,0,1,0,1,3,0,0,1,0,0,0,0,0,0,0,0,0
+194,gamma-Hydroxybutyric acid lactone,gamma-Hydroxybutyric acid lactone,Non-salt,3,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+195,4-Bromo-alpha-PVP HCl,4-Bromo-alpha-PVP HCl,Salt,8,0,0,6,0,1,0,0,2,1,0,0,1,0,0,0,0,0,0,0,0
+196,25C-NBOMe HCl,25C-NBOMe HCl,Salt,6,0,0,12,0,0,3,2,4,1,0,3,1,0,0,0,0,0,0,0,0
+197,ortho-Fluorofentanyl HCl,ortho-Fluorofentanyl HCl,Salt,9,0,0,12,0,0,2,0,0,2,0,0,1,0,0,0,1,0,0,0,0
+198,gamma-Hydroxybutyric acid,gamma-Hydroxybutyric acid,Unresolved,9,0,0,0,0,0,0,0,0,0,5,2,0,2,0,0,0,0,0,0,0
+199,5-Fluoro-AB-PINACA,5-Fluoro-AB-PINACA,Non-salt,9,0,0,7,0,0,0,1,1,1,1,0,0,0,0,0,1,0,0,0,0
+200,Psilocybin,Psilocybin,Non-salt,4,0,0,8,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0
+201,AB-FUBINACA 2-fluorobenzyl isomer,AB-FUBINACA 2-fluorobenzyl isomer,Non-salt,5,0,0,13,0,0,1,1,1,1,1,0,0,0,0,0,1,0,0,0,0
+202,25N-NBOMe HCl,25N-NBOMe HCl,Salt,6,0,0,12,0,0,3,2,4,0,0,3,2,0,0,0,0,0,1,0,0
+203,5-Fluoro-AMB,5-Fluoro-AMB,Non-salt,10,0,0,8,1,0,0,1,1,1,1,0,0,1,0,0,0,0,0,0,0
+204,para-Methyl cyclopropyl fentanyl HCl,para-Methyl cyclopropyl fentanyl HCl,Salt,11,0,0,12,0,0,0,0,2,0,0,0,1,0,0,0,1,0,0,0,0
+205,Norfentanyl,Norfentanyl,Non-salt,7,0,0,6,0,0,6,6,6,0,0,0,1,0,0,0,1,0,0,0,0
+206,AB-001,AB-001,Non-salt,15,0,0,8,0,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0
+207,Naloxone HCl dihydrate,Naloxone HCl dihydrate,Salt,10,1,0,6,0,1,3,2,2,0,2,1,1,0,0,0,0,0,0,0,0
+208,Despropionyl meta-chlorofentanyl,Despropionyl meta-chlorofentanyl,Non-salt,7,0,0,12,0,0,0,1,0,1,0,0,2,0,0,0,0,0,0,0,0
+209,Flubromazepam,Flubromazepam,Non-salt,1,0,0,12,0,0,2,1,2,2,1,0,0,0,0,0,0,0,0,0,0
+210,"CP 47,497","CP 47,497",Non-salt,16,0,0,6,0,0,1,1,2,0,3,0,0,0,0,0,0,0,0,0,0
+211,JWH-018,JWH-018,Non-salt,5,0,0,18,0,1,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+212,"4,5-(Methylenedioxy)-2-aminoindan HCl","4,5-(Methylenedioxy)-2-aminoindan HCl",Salt,4,0,0,6,0,0,3,2,2,0,0,2,1,0,0,0,0,0,0,0,0
+213,Lisdexamfetamine dimesylate,Lisdexamfetamine dimesylate,Salt,10,0,0,6,0,0,0,0,0,0,1,0,2,0,0,0,0,0,0,0,0
+214,Desipramine HCl,Desipramine HCl,Salt,6,0,0,12,0,0,2,0,0,0,0,0,2,0,0,0,0,0,0,0,0
+215,ADB-PINACA,ADB-PINACA,Non-salt,10,0,0,7,0,0,0,1,1,1,1,0,0,0,0,0,1,0,0,0,0
+216,2-Thiophenoyl fentanyl HCl,2-Thiophenoyl fentanyl HCl,Salt,7,0,0,16,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0
+217,AM-2201 Benzimidazole,AM-2201 Benzimidazole,Non-salt,5,0,0,17,0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+218,AB-CHMICA,AB-CHMICA,Non-salt,11,0,0,8,0,0,0,1,1,0,2,0,0,0,0,0,0,0,0,0,0
+219,MMB-CHMICA,MMB-CHMICA,Non-salt,12,0,0,8,1,0,0,1,1,0,1,0,0,1,0,0,0,0,0,0,0
+220,"d,l-Amphetamine phosphate dibasic","d,l-Amphetamine phosphate dibasic",Unresolved,3,0,0,6,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+221,alpha-butylaminohexanophenone HCl (lot #0556909-22),alpha-butylaminohexanophenone HCl (lot #0556909-22),Salt,9,0,0,6,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+222,Meperidine HCl,Meperidine HCl,Salt,8,0,0,6,1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0
+223,5-Fluoro-NPB-22,5-Fluoro-NPB-22,Non-salt,5,0,0,16,1,0,0,1,1,1,0,0,0,1,0,0,0,0,0,0,0
+224,"1,(5-alpha)-androsten-17-alpha-methyl-17-beta-ol-3-one","1,(5-alpha)-androsten-17-alpha-methyl-17-beta-ol-3-one",Non-salt,17,1,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+225,"(S)-(-)-alpha,alpha-diphenyl-2-pyrrolidinemethanol","(S)-(-)-alpha,alpha-diphenyl-2-pyrrolidinemethanol",Non-salt,8,0,0,12,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+226,N-Ethylpentylone HCl,N-Ethylpentylone HCl,Salt,7,0,0,6,0,1,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+227,"5-Methoxy-N,N-diisopropyltryptamine HCl","5-Methoxy-N,N-diisopropyltryptamine HCl",Unresolved,9,0,0,8,0,0,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0
+228,3-Methoxy PCP HCl,3-Methoxy PCP HCl,Salt,12,0,0,6,0,0,0,1,0,0,0,1,1,0,0,0,0,0,0,0,0
+229,3-Bromomethcathinone HCl,3-Bromomethcathinone HCl,Unresolved,3,0,0,6,0,1,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0
+230,Boldenone undecylenate,Boldenone undecylenate,Non-salt,22,3,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+231,Z-Crotonyl fentanyl base,Z-Crotonyl fentanyl base,Non-salt,8,1,0,12,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0
+232,Safrole,Safrole,Non-salt,2,1,0,6,0,0,1,1,2,0,0,2,0,0,0,0,0,0,0,0,0
+233,EG-018,EG-018,Non-salt,5,0,0,22,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+234,UR-144,UR-144,Non-salt,12,0,0,8,0,1,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+235,MEP-FUBICA,MEP-FUBICA,Non-salt,6,0,0,14,1,0,0,1,3,1,1,0,0,1,0,0,0,0,0,0,0
+236,Levomethorphan,Levomethorphan,Non-salt,12,0,0,6,0,0,1,1,2,0,0,1,1,0,0,0,0,0,0,0,0
+237,URB 597,URB 597,Non-salt,6,0,0,12,0,0,0,2,0,0,2,1,0,0,0,0,0,0,0,0,0
+238,Azaperone,Azaperone,Non-salt,7,0,0,11,0,1,0,0,2,1,0,0,2,0,0,0,0,0,0,0,0
+239,Isopropyl U-47700,Isopropyl U-47700,Non-salt,11,0,0,6,0,0,1,1,2,2,0,0,1,0,0,0,1,0,0,0,0
+240,alpha-Methylacetyl fentanyl HCl,alpha-Methylacetyl fentanyl HCl,Salt,9,0,0,12,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0
+241,Despropionyl meta-Fluorofentanyl,Despropionyl meta-Fluorofentanyl,Non-salt,7,0,0,12,0,0,0,1,0,1,0,0,2,0,0,0,0,0,0,0,0
+242,5-Fluoro-EDMB-PINACA,5-Fluoro-EDMB-PINACA,Non-salt,12,0,0,7,1,0,0,1,1,1,0,0,0,1,0,0,1,0,0,0,0
+243,N-methyl-norfentanyl citrate,N-methyl-norfentanyl citrate,Unresolved,8,0,0,6,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0
+244,Methylclonazepam,Methylclonazepam,Non-salt,2,0,0,12,0,0,2,1,2,1,0,0,1,0,0,0,1,0,1,0,0
+245,t-boc norfentanyl,t-boc norfentanyl,Non-salt,11,0,0,6,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0
+246,ortho-chlorofentanyl HCl,ortho-chlorofentanyl HCl,Unresolved,9,0,0,12,0,0,1,0,0,1,0,0,1,0,0,0,1,0,0,0,0
+247,Butyryl Fentanyl HCl,Butyryl Fentanyl HCl,Salt,11,0,0,12,0,0,1,0,0,0,0,1,1,0,0,0,1,0,0,0,0
+248,"3,4,5-Trimethoxycocaine base","3,4,5-Trimethoxycocaine base",Non-salt,12,0,0,6,2,0,2,3,2,0,0,3,1,2,0,0,0,0,0,0,0
+249,"d,l-Methcathinone HCl","d,l-Methcathinone HCl",Salt,3,0,0,6,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+250,"3,4-Methylenedioxypyrrolidinobutiophenone HCl","3,4-Methylenedioxypyrrolidinobutiophenone HCl",Salt,8,0,0,6,0,1,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+251,Methylamine HCl,Methylamine HCl,Salt,1,0,0,8,0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0
+252,Citric acid anhydrous,Citric acid anhydrous,Non-salt,3,0,0,0,0,0,0,0,0,0,4,0,0,3,0,0,0,0,0,0,0
+253,N-Ethyl-4-methoxyamphetamine HCl,N-Ethyl-4-methoxyamphetamine HCl,Salt,6,0,0,6,0,0,0,0,2,0,0,1,1,0,0,0,0,0,0,0,0
+254,Letrozole,Letrozole,Non-salt,1,0,0,14,0,0,0,0,4,0,0,0,0,0,0,0,0,2,0,0,0
+255,Trazodone HCl,Trazodone HCl,Salt,7,0,0,12,0,0,0,1,0,1,0,0,2,0,0,0,0,0,0,0,0
+256,4-fluoro-3-methyl-alpha-Pyrrolidinovalerophenone HCl,4-fluoro-3-methyl-alpha-Pyrrolidinovalerophenone HCl,Unresolved,10,0,0,6,0,0,1,1,2,1,0,0,1,0,0,0,0,0,0,0,0
+257,Quinine HCl dihydrate,Quinine HCl dihydrate,Unresolved,8,2,0,5,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+258,para-Methoxymethamphetamine HCl,para-Methoxymethamphetamine HCl,Unresolved,5,0,0,6,0,0,0,0,2,0,0,1,1,0,0,0,0,0,0,0,0
+259,APP-BINACA,APP-BINACA,Non-salt,6,0,0,13,0,0,0,1,1,0,1,0,0,0,0,0,1,0,0,0,0
+260,Atropine sulfate monohydrate,Atropine sulfate monohydrate,Salt,20,0,0,12,2,0,0,0,0,0,2,0,2,2,0,0,0,0,0,0,0
+261,3-Methyl butyryl fentanyl HCl,3-Methyl butyryl fentanyl HCl,Salt,11,0,0,12,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0
+262,"CP 47,497 C8 homologue","CP 47,497 C8 homologue",Non-salt,16,0,0,6,0,0,1,1,2,0,2,0,0,0,0,0,0,0,0,0,0
+263,N-Isobutyl pentylone HCl,N-Isobutyl pentylone HCl,Unresolved,9,0,0,6,0,1,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+264,"5,6-(Methylenedioxy)-2-aminoindan HCl","5,6-(Methylenedioxy)-2-aminoindan HCl",Unresolved,4,0,0,6,0,0,2,2,4,0,0,2,1,0,0,0,0,0,0,0,0
+265,4-Fluoromethcathinone HCl,4-Fluoromethcathinone HCl,Salt,3,0,0,6,0,1,0,0,2,1,0,0,1,0,0,0,0,0,0,0,0
+266,"(1S,2R)-(+)-N-Methylephedrine base","(1S,2R)-(+)-N-Methylephedrine base",Non-salt,5,0,0,6,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0
+267,meta-Fluorobutyryl fentanyl HCl,meta-Fluorobutyryl fentanyl HCl,Salt,10,0,0,12,0,0,0,1,0,1,0,0,1,0,0,0,1,0,0,0,0
+268,Dimenhydrinate,Dimenhydrinate,Special,7,0,0,17,0,0,0,1,1,1,0,1,1,0,0,0,0,0,0,0,0
+269,para-Methoxy fentanyl HCl,para-Methoxy fentanyl HCl,Salt,10,0,0,12,0,0,0,0,2,0,0,1,1,0,0,0,1,0,0,0,0
+270,meta-Methyl acetyl fentanyl HCl,meta-Methyl acetyl fentanyl HCl,Salt,9,0,0,12,0,0,0,1,0,0,0,0,1,0,0,0,1,0,0,0,0
+271,Promethazine HCl,Promethazine HCl,Salt,5,0,0,12,0,0,2,0,0,0,0,0,2,0,0,0,0,0,0,0,0
+272,"5-Methoxy-N,N-dipropyltryptamine HCl","5-Methoxy-N,N-dipropyltryptamine HCl",Unresolved,9,0,0,8,0,0,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0
+273,L-Glutamine,L-Glutamine,Non-salt,3,0,0,0,0,0,0,0,0,0,2,0,1,1,0,0,0,0,0,0,0
+274,MAM2201,MAM2201,Non-salt,6,0,0,18,0,1,0,1,3,1,0,0,0,0,0,0,0,0,0,0,0
+275,Theobromine,Theobromine,Non-salt,2,0,0,5,0,0,0,1,3,0,1,0,0,0,0,0,0,0,0,0,0
+276,ortho-Fluoro acrylfentanyl HCl,ortho-Fluoro acrylfentanyl HCl,Unresolved,7,1,0,12,0,0,1,0,0,1,0,0,1,0,0,0,1,0,0,0,0
+277,Codeine phosphate hemihydrate,Codeine phosphate hemihydrate,Salt,20,2,0,12,0,0,6,4,4,0,2,4,2,0,0,0,0,0,0,0,0
+278,Methenolone Enanthate,Methenolone Enanthate,Non-salt,23,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+279,"N,N-Diethylpentylone HCl","N,N-Diethylpentylone HCl",Salt,9,0,0,6,0,1,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+280,"4-Acetoxy-N,N-dimethyltryptamine fumarate","4-Acetoxy-N,N-dimethyltryptamine fumarate",Salt,5,1,0,8,1,0,0,1,0,0,2,0,1,3,0,0,0,0,0,0,0
+281,5-Iodo-2-aminoindan HCl,5-Iodo-2-aminoindan HCl,Salt,3,0,0,6,0,0,1,1,2,1,0,0,1,0,0,0,0,0,0,0,0
+282,Metronidazole,Metronidazole,Non-salt,3,0,0,3,0,0,2,1,1,0,1,0,1,0,0,0,0,0,1,0,0
+283,2C-I HCl,2C-I HCl,Salt,4,0,0,6,0,0,2,2,4,1,0,2,1,0,0,0,0,0,0,0,0
+284,2-Fluoro deschloronorketamine HCl,2-Fluoro deschloronorketamine HCl,Salt,5,0,0,6,0,1,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0
+285,"d,l-Ephedrine HCl","d,l-Ephedrine HCl",Salt,4,0,0,6,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0
+286,Dimethyltryptamine base,Dimethyltryptamine base,Non-salt,4,0,0,8,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+287,4-Methyl-N-Ethylhexanophenone HCl,4-Methyl-N-Ethylhexanophenone HCl,Salt,8,0,0,6,0,1,0,0,2,0,0,0,1,0,0,0,0,0,0,0,0
+288,3-Fluorophenmetrazine HCl,3-Fluorophenmetrazine HCl,Salt,5,0,0,6,0,0,0,1,0,1,0,1,1,0,0,0,0,0,0,0,0
+289,5-Chloro-UR-144,5-Chloro-UR-144,Non-salt,12,0,0,8,0,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0
+290,2C-I HCl,2C-I HCl,Salt,4,0,0,6,0,0,2,2,4,1,0,2,1,0,0,0,0,0,0,0,0
+291,"4-Chloro-2,5-dimethoxyamphetamine HCl (DOC)","4-Chloro-2,5-dimethoxyamphetamine HCl (DOC)",Salt,5,0,0,6,0,0,2,2,4,1,0,2,1,0,0,0,0,0,0,0,0
+292,Enalapril maleate,Enalapril maleate,Salt,11,1,0,6,1,0,0,0,0,0,3,0,1,4,0,0,1,0,0,0,0
+293,APP-CHMINACA,APP-CHMINACA,Non-salt,9,0,0,13,0,0,0,1,1,0,1,0,0,0,0,0,1,0,0,0,0
+294,5-Methoxy DBT,5-Methoxy DBT,Non-salt,11,0,0,8,0,0,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0
+295,Despropionyl para-chlorofentanyl HCl,Despropionyl para-chlorofentanyl HCl,Salt,7,0,0,12,0,0,0,0,2,1,0,0,2,0,0,0,0,0,0,0,0
+296,Sertraline HCl,Sertraline HCl,Unresolved,10,0,0,24,0,0,4,2,4,4,0,0,2,0,0,0,0,0,0,0,0
+297,3-Hydroxy PCE HCl,3-Hydroxy PCE HCl,Salt,8,0,0,6,0,0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0
+298,Sildenafil citrate,Sildenafil citrate,Salt,14,0,0,11,0,0,1,2,4,0,4,1,2,3,0,0,0,0,0,0,0
+299,Cannabidiolic Acid,Cannabidiolic Acid,Non-salt,11,2,0,6,0,0,4,4,4,0,3,0,0,1,0,0,0,0,0,0,0
+300,para-Methylfentanyl HCl,para-Methylfentanyl HCl,Unresolved,10,0,0,12,0,0,0,0,2,0,0,0,1,0,0,0,1,0,0,0,0
+301,Heroin Hydrochloride Monohydrate,Heroin Hydrochloride Monohydrate,Salt,11,1,0,6,2,0,3,2,2,0,0,1,1,2,0,0,0,0,0,0,0
+302,Meclonazepam,Meclonazepam,Non-salt,2,0,0,12,0,0,2,1,2,1,1,0,1,0,0,0,0,0,1,0,0
+303,4-Fluoromethylphenidate HCl,4-Fluoromethylphenidate HCl,Unresolved,7,0,0,6,1,0,0,0,2,1,0,0,1,1,0,0,0,0,0,0,0
+304,4-Ethylethcathinone HCl,4-Ethylethcathinone HCl,Salt,6,0,0,6,0,1,0,0,2,0,0,0,1,0,0,0,0,0,0,0,0
+305,Methoxphenidine HCl,Methoxphenidine HCl,Salt,8,0,0,12,0,0,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0
+306,l-methamphetamine HCl,l-methamphetamine HCl,Salt,4,0,0,6,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+307,Diltiazem HCl,Diltiazem HCl,Salt,7,1,0,12,1,0,1,0,2,0,2,1,1,3,0,0,1,0,0,0,0
+308,"(1R,2S)-(-)-N-Methylephedrine base","(1R,2S)-(-)-N-Methylephedrine base",Unresolved,5,0,0,6,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+309,2-Methoxymethamphetamine HCl,2-Methoxymethamphetamine HCl,Salt,5,0,0,6,0,0,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0
+310,MT-45 diHCl,MT-45 diHCl,Salt,12,0,0,12,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0
+311,4-Methoxybutyrylfentanyl HCl,4-Methoxybutyrylfentanyl HCl,Unresolved,11,0,0,12,0,0,0,0,2,0,0,1,1,0,0,0,1,0,0,0,0
+312,4-(2-aminopropyl)benzofuran HCl,4-(2-aminopropyl)benzofuran HCl,Unresolved,3,0,0,8,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+313,3-Ethylmethcathinone HCl,3-Ethylmethcathinone HCl,Salt,5,0,0,6,0,1,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0
+314,Protonitazene HCl,Protonitazene HCl,Unresolved,10,0,0,13,0,0,1,0,2,0,0,1,2,0,0,0,0,0,1,0,0
+315,4-Hydroxy-MiPT,4-Hydroxy-MiPT,Non-salt,6,0,0,8,0,0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0
+316,Brompheniramine maleate,Brompheniramine maleate,Salt,5,1,0,11,0,0,0,0,2,1,2,0,1,2,0,0,0,0,0,0,0
+317,5-fluoro MPP-PICA,5-fluoro MPP-PICA,Non-salt,8,0,0,14,1,0,0,1,1,1,1,0,0,1,0,0,0,0,0,0,0
+318,Boldenone Propionate,Boldenone Propionate,Non-salt,16,2,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+319,4-Chloro-alpha-PPP HCl,4-Chloro-alpha-PPP HCl,Salt,6,0,0,6,0,1,0,0,2,1,0,0,1,0,0,0,0,0,0,0,0
+320,"N-Ethyl-N-methyl-1,2-diphenylethanamine HCl","N-Ethyl-N-methyl-1,2-diphenylethanamine HCl",Unresolved,5,0,0,12,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+321,5-MeO-MIPT Base,5-MeO-MIPT Base,Unresolved,7,0,0,8,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0
+322,CH-PIATA,CH-PIATA,Non-salt,12,0,0,8,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+323,Tianeptine Sodium Salt,Tianeptine Sodium Salt,Salt,8,0,0,12,0,0,2,1,2,1,0,0,2,0,0,0,0,0,0,0,0
+324,"3,4-Methylenedioxycathinone HCl","3,4-Methylenedioxycathinone HCl",Salt,3,0,0,6,0,1,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+325,"(1S,2S)-(+)-Pseudoephedrine base","(1S,2S)-(+)-Pseudoephedrine base",Salt,4,0,0,6,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0
+326,Benzylfentanyl HCl,Benzylfentanyl HCl,Salt,8,0,0,12,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0
+327,JWH-018 indazole,JWH-018 indazole,Non-salt,5,0,0,17,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+328,"3,4-Methylenedioxy PV8 HCl","3,4-Methylenedioxy PV8 HCl",Salt,11,0,0,6,0,1,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+329,Methadone HCl),Methadone HCl),Salt,8,0,0,12,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+330,"4-Acetoxy-N,N-dimethyltryptamine HCl","4-Acetoxy-N,N-dimethyltryptamine HCl",Unresolved,5,0,0,8,1,0,0,1,0,0,0,0,1,1,0,0,0,0,0,0,0
+331,Cathinone HCl,Cathinone HCl,Salt,2,0,0,6,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+332,Eszopiclone,Eszopiclone,Non-salt,6,0,0,9,0,0,1,0,2,1,0,0,1,1,0,0,1,0,0,0,0
+333,N-Benzyl para-fluoro cyclopropyl norfentanyl HCl,N-Benzyl para-fluoro cyclopropyl norfentanyl HCl,Unresolved,9,0,0,12,0,0,0,0,2,1,0,0,1,0,0,0,1,0,0,0,0
+334,Zopiclone,Zopiclone,Non-salt,6,0,0,9,0,0,1,0,2,1,0,0,1,1,0,0,1,0,0,0,0
+335,"A-834,735","A-834,735",Non-salt,13,0,0,8,0,1,0,1,1,0,0,1,0,0,0,0,0,0,0,0,0
+336,dl-Amphetamine sulfate,dl-Amphetamine sulfate,Salt,6,0,0,12,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0
+337,Dehydroisoandrosterone 3-Acetate,Dehydroisoandrosterone 3-Acetate,Non-salt,17,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+338,"4-estren-3beta,17beta-diol","4-estren-3beta,17beta-diol",Non-salt,18,1,1,0,2,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0
+339,Zolpidem Tartrate,Zolpidem Tartrate,Salt,12,0,0,26,0,0,2,0,6,0,4,0,0,2,0,0,2,0,0,0,0
+340,meta-chlorofentanyl HCl,meta-chlorofentanyl HCl,Salt,9,0,0,12,0,0,0,1,0,1,0,0,1,0,0,0,1,0,0,0,0
+341,meta-bromofentanyl HCl,meta-bromofentanyl HCl,Salt,9,0,0,12,0,0,0,1,0,1,0,0,1,0,0,0,1,0,0,0,0
+342,JWH-018 N-(5-chloropentyl) analog,JWH-018 N-(5-chloropentyl) analog,Non-salt,5,0,0,18,0,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0
+343,RCS-8,RCS-8,Non-salt,10,0,0,14,0,1,0,2,1,0,0,1,0,0,0,0,0,0,0,0,0
+344,Dextromethorphan HBr,Dextromethorphan HBr,Unresolved,16,0,0,12,0,0,2,1,2,0,2,3,1,0,0,0,0,0,0,0,0
+345,Mitragynine,Mitragynine,Non-salt,12,1,0,8,1,0,1,1,1,0,0,2,1,1,0,0,0,0,0,0,0
+346,Amoxycillin trihydrate,Amoxycillin trihydrate,Unresolved,8,0,0,6,0,0,0,0,2,0,3,0,1,1,0,0,1,0,0,0,0
+347,p-fluorobutyrylfentanyl base,p-fluorobutyrylfentanyl base,Non-salt,10,0,0,12,0,0,0,0,2,1,0,0,1,0,0,0,1,0,0,0,0
+348,Ephedrine base,Ephedrine base,Salt,8,0,0,12,0,0,0,0,0,0,2,0,2,0,0,0,0,0,0,0,0
+349,2-Furanylbenzyl fentanyl,2-Furanylbenzyl fentanyl,Non-salt,6,0,0,16,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0
+350,deschloroetizolam,deschloroetizolam,Non-salt,4,0,0,12,0,0,3,3,5,0,0,0,0,0,0,0,0,0,0,0,0
+351,Heptyl UR-144,Heptyl UR-144,Non-salt,14,0,0,8,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+352,"(S,R)-Noscapine base","(S,R)-Noscapine base",Non-salt,9,0,0,12,1,0,7,6,6,0,0,5,1,1,0,0,0,0,0,0,0
+353,Fentanyl HCl,Fentanyl HCl,Salt,11,0,0,12,0,0,2,2,4,1,0,2,1,0,0,0,1,0,0,0,0
+354,Tetracaine HCl,Tetracaine HCl,Salt,8,0,0,6,1,0,0,0,2,0,0,0,2,1,0,0,0,0,0,0,0
+355,Creatine hydrate,Creatine hydrate,Non-salt,2,0,0,0,0,0,0,0,0,0,1,0,2,1,0,0,0,0,0,0,0
+356,Diclazepam,Diclazepam,Non-salt,2,0,0,12,0,0,2,1,2,2,0,0,0,0,0,0,1,0,0,0,0
+357,7-(2-Aminopropyl)benzofuran HCl,7-(2-Aminopropyl)benzofuran HCl,Unresolved,3,0,0,8,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+358,Dromostanolone,Dromostanolone,Non-salt,21,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+359,Tetrahydrofuran fentanyl HCl,Tetrahydrofuran fentanyl HCl,Salt,11,0,0,12,0,0,6,6,6,0,0,1,1,0,0,0,1,0,0,0,0
+360,Cannabigerol,Cannabigerol,Non-salt,11,2,0,6,0,0,2,3,2,0,2,0,0,0,0,0,0,0,0,0,0
+361,(R)-Modafinil,(R)-Modafinil,Unresolved,4,0,0,18,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0
+362,t-boc-4-Anilinopiperidine,t-boc-4-Anilinopiperidine,Non-salt,9,0,0,6,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0
+363,l-Ephedrine HCl,l-Ephedrine HCl,Salt,11,0,0,19,0,0,5,4,8,0,0,4,1,0,0,0,0,0,0,0,0
+364,5-fluoro EMB-PICA,5-fluoro EMB-PICA,Non-salt,11,0,0,8,1,0,0,1,1,1,1,0,0,1,0,0,0,0,0,0,0
+365,"2',5'-Dimethoxy fentanyl HCl","2',5'-Dimethoxy fentanyl HCl",Salt,11,0,0,12,0,0,1,1,2,0,0,2,1,0,0,0,1,0,0,0,0
+366,THCA-A,THCA-A,Non-salt,13,1,0,6,0,0,4,4,4,0,2,1,0,1,0,0,0,0,0,0,0
+367,Acetoacetanilide,Acetoacetanilide,Non-salt,2,0,0,6,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+368,Tramadol HCl,Tramadol HCl,Salt,10,0,0,6,0,0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,0
+369,4-methylmethcathinone HCl,4-methylmethcathinone HCl,Salt,4,0,0,6,0,1,0,0,2,0,0,0,1,0,0,0,0,0,0,0,0
+370,"N,N-dipropyltryptamine HCl","N,N-dipropyltryptamine HCl",Unresolved,8,0,0,8,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+371,4-acetoxy-DET HCl,4-acetoxy-DET HCl,Unresolved,7,0,0,8,1,0,0,1,0,0,0,0,1,1,0,0,0,0,0,0,0
+372,Talc,Talc,Special,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+373,Olanzapine,Olanzapine,Non-salt,6,0,0,10,0,0,2,2,2,0,0,0,3,0,0,0,0,0,0,0,0
+374,4-fluoro Deschloroketamine HCl,4-fluoro Deschloroketamine HCl,Salt,6,0,0,6,0,1,0,0,2,1,0,0,1,0,0,0,0,0,0,0,0
+375,para-Fluoroisobutyrylfentanyl HCl,para-Fluoroisobutyrylfentanyl HCl,Salt,10,0,0,12,0,0,0,0,2,1,0,0,1,0,0,0,1,0,0,0,0
+376,Oxymorphone,Oxymorphone,Salt,10,0,0,6,0,1,3,2,2,0,2,1,1,0,0,0,0,0,0,0,0
+377,4-Fluoro ADB,4-Fluoro ADB,Non-salt,11,0,0,7,1,0,0,1,1,1,0,0,0,1,0,0,1,0,0,0,0
+378,Imipramine HCl,Imipramine HCl,Salt,7,0,0,12,0,0,2,0,0,0,0,0,2,0,0,0,0,0,0,0,0
+379,Loratadine,Loratadine,Non-salt,8,1,0,11,0,0,2,1,2,1,0,0,0,1,0,0,0,0,0,0,0
+380,4-Fluoro-alpha-PHP HCl,4-Fluoro-alpha-PHP HCl,Unresolved,9,0,0,6,0,1,0,0,2,1,0,0,1,0,0,0,0,0,0,0,0
+381,Pivaloyl fentanyl HCl,Pivaloyl fentanyl HCl,Salt,11,0,0,12,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0
+382,Carbamazepine,Carbamazepine,Non-salt,0,1,0,12,0,0,2,0,0,0,1,0,1,0,0,0,0,0,0,0,0
+383,19-Norandrost-4-ene-3beta-ol-17-one,19-Norandrost-4-ene-3beta-ol-17-one,Non-salt,15,1,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+384,U-47931E,U-47931E,Non-salt,9,0,0,6,0,0,0,0,2,1,0,0,1,0,0,0,1,0,0,0,0
+385,Ambroxol HCl,Ambroxol HCl,Salt,7,0,0,6,0,0,2,3,2,2,1,0,2,0,0,0,0,0,0,0,0
+386,2-(5-Methoxy-1-benzofuran-3-yl)-N-ethylethamine HCl,2-(5-Methoxy-1-benzofuran-3-yl)-N-ethylethamine HCl,Salt,5,0,0,8,0,0,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0
+387,PX-2,PX-2,Non-salt,7,0,0,13,0,0,0,1,1,1,1,0,0,0,0,0,1,0,0,0,0
+388,Barbital,Barbital,Non-salt,5,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0
+389,"N-Benzyl-3,4-dimethoxyamphetamine HCl","N-Benzyl-3,4-dimethoxyamphetamine HCl",Unresolved,6,0,0,12,0,0,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+390,25I-NBOH HCl,25I-NBOH HCl,Salt,5,0,0,12,0,0,3,2,4,1,1,2,1,0,0,0,0,0,0,0,0
+391,"N-Propyl-3,4-methylenedioxycathinone HCl","N-Propyl-3,4-methylenedioxycathinone HCl",Salt,6,0,0,6,0,1,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+392,4-cyano CUMYL-BUTINACA,4-cyano CUMYL-BUTINACA,Non-salt,7,0,0,13,0,0,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0
+393,Triazolam,Triazolam,Non-salt,2,0,0,14,0,0,4,2,5,2,0,0,0,0,0,0,0,0,0,0,0
+394,Mescaline sulfate dihydrate,Mescaline sulfate dihydrate,Unresolved,5,0,0,6,0,0,2,3,2,0,0,3,1,0,0,0,0,0,0,0,0
+395,Etizolam,Etizolam,Non-salt,4,0,0,12,0,0,4,3,5,1,0,0,0,0,0,0,0,0,0,0,0
+396,beta'-Phenyl fentanyl,beta'-Phenyl fentanyl,Non-salt,9,0,0,18,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0
+397,Carisoprodol,Carisoprodol,Non-salt,10,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0,0,0,0,0
+398,U-47700 base,U-47700 base,Non-salt,9,0,0,6,0,0,1,1,2,2,0,0,1,0,0,0,1,0,0,0,0
+399,para-methyl furanyl fentanyl HCl,para-methyl furanyl fentanyl HCl,Salt,8,0,0,16,0,0,0,0,2,0,0,0,1,0,0,0,1,0,0,0,0
+400,Aminopyrine,Aminopyrine,Non-salt,4,0,0,9,0,0,3,3,3,0,0,0,1,0,0,0,0,0,0,0,0
+401,Cannabidivarin,Cannabidivarin,Non-salt,9,2,0,6,0,0,2,3,2,0,2,0,0,0,0,0,0,0,0,0,0
+402,5-EAPB HCl,5-EAPB HCl,Salt,5,0,0,8,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+403,BB-22,BB-22,Non-salt,7,0,0,17,1,0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0
+404,3-Fluoromethcathinone HCl,3-Fluoromethcathinone HCl,Unresolved,3,0,0,6,0,1,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0
+405,JWH-018 Benzimidazole,JWH-018 Benzimidazole,Non-salt,5,0,0,17,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+406,"(1S,2S)-(+)-Pseudoephedrine HCl","(1S,2S)-(+)-Pseudoephedrine HCl",Salt,4,0,0,6,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0
+407,5-Fluoro MN-18,5-Fluoro MN-18,Non-salt,5,0,0,17,0,0,0,1,1,1,0,0,0,0,0,0,1,0,0,0,0
+408,alpha-Pyrrolidinoisohexanophenone HCl,alpha-Pyrrolidinoisohexanophenone HCl,Salt,9,0,0,6,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+409,meta-Fluorofentanyl HCl,meta-Fluorofentanyl HCl,Unresolved,7,0,0,12,0,0,0,1,0,1,0,0,2,0,0,0,0,0,0,0,0
+410,Bupropion HCl,Bupropion HCl,Salt,6,0,0,6,0,1,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0
+411,Ethylphenidate HCl,Ethylphenidate HCl,Salt,8,0,0,6,1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0
+412,Grifulvin,Grifulvin,Non-salt,7,1,0,6,0,2,4,4,4,1,0,4,0,0,0,0,0,0,0,0,0
+413,Mannitol,Mannitol,Non-salt,6,0,0,0,0,0,0,0,0,0,6,0,0,0,0,0,0,0,0,0,0
+414,4-Methylamphetamine HCl,4-Methylamphetamine HCl,Salt,4,0,0,6,0,0,0,0,2,0,0,0,1,0,0,0,0,0,0,0,0
+415,2-methyl AP-237 HCl,2-methyl AP-237 HCl,Salt,9,1,0,6,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0
+416,beta-Hydroxy fentanyl HCl,beta-Hydroxy fentanyl HCl,Salt,9,0,0,12,0,0,0,0,0,0,1,0,1,0,0,0,1,0,0,0,0
+417,URB602,URB602,Non-salt,6,0,0,12,0,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0
+418,Methaqualone base,Methaqualone base,Non-salt,2,0,0,14,0,0,2,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+419,ortho-Fluoroisobutyryl fentanyl HCl,ortho-Fluoroisobutyryl fentanyl HCl,Unresolved,10,0,0,12,0,0,1,0,0,1,0,0,1,0,0,0,1,0,0,0,0
+420,Dimethyl terephthalate,Dimethyl terephthalate,Non-salt,2,0,0,6,2,0,0,0,2,0,0,0,0,2,0,0,0,0,0,0,0
+421,Desmethylflunitrazepam,Desmethylflunitrazepam,Non-salt,1,0,0,12,0,0,1,1,2,1,1,0,0,0,0,0,0,0,0,0,0
+422,Amitriptyline HCl,Amitriptyline HCl,Salt,6,1,0,12,0,0,2,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+423,Cyclopentanoyl Fentanyl HCl,Cyclopentanoyl Fentanyl HCl,Unresolved,12,0,0,12,0,0,0,0,2,1,0,0,1,0,0,0,1,0,0,0,0
+424,EAM-2201,EAM-2201,Non-salt,7,0,0,18,0,1,0,1,3,1,0,0,0,0,0,0,0,0,0,0,0
+425,AB-CHMINACA,AB-CHMINACA,Non-salt,11,0,0,7,0,0,0,1,1,0,1,0,0,0,0,0,1,0,0,0,0
+426,JWH-203,JWH-203,Non-salt,6,0,0,14,0,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0
+427,Piperidylthiambutene HCl,Piperidylthiambutene HCl,Salt,7,1,0,8,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+428,Despropionyl ortho-chlorofentanyl HCl monohydrate,Despropionyl ortho-chlorofentanyl HCl monohydrate,Salt,7,0,0,12,0,0,1,0,0,1,0,0,2,0,0,0,0,0,0,0,0
+429,2C-C HCl,2C-C HCl,Salt,4,0,0,6,0,0,2,2,4,1,0,2,1,0,0,0,0,0,0,0,0
+430,"(6aR,9S)-delta10-THC","(6aR,9S)-delta10-THC",Non-salt,13,1,0,6,0,0,2,3,2,0,1,1,0,0,0,0,0,0,0,0,0
+431,MDMB-4en-PINACA,MDMB-4en-PINACA,Non-salt,9,1,0,7,1,0,0,1,1,0,0,0,0,1,0,0,1,0,0,0,0
+432,"3-Chloro-N,N-Dimethylcathinone HCl","3-Chloro-N,N-Dimethylcathinone HCl",Salt,4,0,0,6,0,1,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0
+433,2-Chloroethcathinone HCl,2-Chloroethcathinone HCl,Salt,4,0,0,6,0,1,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0
+434,"N-(1-methylpentyl)-3,4-DMA HCl","N-(1-methylpentyl)-3,4-DMA HCl",Salt,11,0,0,6,0,0,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+435,MDMB-5Br-INACA,MDMB-5Br-INACA,Non-salt,6,0,0,7,1,0,0,0,1,1,0,0,0,1,0,0,1,0,0,0,0
+436,3-Fluoromethamphetamine HCl,3-Fluoromethamphetamine HCl,Salt,4,0,0,6,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0
+437,"2,5-Dimethoxyphenethylamine HCl","2,5-Dimethoxyphenethylamine HCl",Salt,6,0,0,6,0,0,2,2,4,0,0,2,1,0,0,0,0,0,0,0,0
+438,Cannabinol,Cannabinol,Non-salt,9,0,0,12,0,0,3,4,6,0,1,1,0,0,0,0,0,0,0,0,0
+439,3-Chloro PCP HCl,3-Chloro PCP HCl,Unresolved,11,0,0,6,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0
+440,UF-17 HCl,UF-17 HCl,Salt,10,0,0,6,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0
+441,Furanyl UF-17 HCl,Furanyl UF-17 HCl,Unresolved,8,0,0,10,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0
+442,Alprazolam,Alprazolam,Non-salt,2,0,0,14,0,0,3,2,5,1,0,0,0,0,0,0,0,0,0,0,0
+443,Buprenorphine HCl,Buprenorphine HCl,Salt,23,0,0,6,0,0,3,2,2,0,2,2,1,0,0,0,0,0,0,0,0
+444,Isotonitazene,Isotonitazene,Salt,14,0,0,13,0,0,1,0,2,0,4,1,2,3,0,0,0,0,1,0,0
+445,Testosterone Enanthate,Testosterone Enanthate,Non-salt,22,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+446,U-51754 HCl,U-51754 HCl,Salt,12,0,0,6,0,0,1,1,2,0,0,2,1,0,0,0,1,0,0,0,0
+447,AM2233,AM2233,Non-salt,7,0,0,14,0,1,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0
+448,CB-13,CB-13,Non-salt,5,0,0,20,0,1,0,0,2,0,0,1,0,0,0,0,0,0,0,0,0
+449,AKB48,AKB48,Non-salt,14,0,0,7,0,0,0,1,1,0,1,0,0,1,0,0,1,0,0,0,0
+450,JWH-307,JWH-307,Non-salt,5,0,0,20,0,1,2,2,3,1,0,0,0,0,0,0,0,0,0,0,0
+451,4-Hydroxy DET,4-Hydroxy DET,Non-salt,6,0,0,8,0,0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0
+452,AB-PINACA,AB-PINACA,Non-salt,9,0,0,7,0,0,0,1,1,0,1,0,0,0,0,0,1,0,0,0,0
+453,Nitrazepam,Nitrazepam,Non-salt,1,0,0,12,0,0,1,1,2,0,1,0,1,0,0,0,0,0,1,0,0
+454,25E-NBOH HCl,25E-NBOH HCl,Unresolved,7,0,0,12,0,0,3,2,4,0,1,2,1,0,0,0,0,0,0,0,0
+455,25D-NBOMe HCl,25D-NBOMe HCl,Salt,7,0,0,12,0,0,3,2,4,0,0,3,1,0,0,0,0,0,0,0,0
+456,2-Ethylethcathinone HCl,2-Ethylethcathinone HCl,Unresolved,6,0,0,6,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+457,"2,3-Dimethylmethcathinone HCl","2,3-Dimethylmethcathinone HCl",Salt,5,0,0,6,0,1,2,1,0,0,0,0,1,0,0,0,0,0,0,0,0
+458,Escaline HCl,Escaline HCl,Salt,6,0,0,6,0,0,2,3,2,0,0,3,1,0,0,0,0,0,0,0,0
+459,Hexanoylfentanyl HCl,Hexanoylfentanyl HCl,Unresolved,12,0,0,12,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0
+460,Diphenhydramine HCl,Diphenhydramine HCl,Salt,5,0,0,12,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0
+461,Tetrahydrofuran fentanyl 3-tetrahydrofurancarboxamide HCl,Tetrahydrofuran fentanyl 3-tetrahydrofurancarboxamide HCl,Unresolved,11,0,0,12,0,0,0,0,0,0,0,1,1,0,0,0,1,0,0,0,0
+462,Lauflumide,Lauflumide,Non-salt,2,0,0,12,0,0,0,0,4,2,1,0,0,0,0,0,0,0,0,0,0
+463,Androstenediol,Androstenediol,Non-salt,17,1,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0
+464,RH-34 HCl,RH-34 HCl,Salt,4,0,0,14,0,0,2,0,0,0,1,1,1,0,0,0,0,0,0,0,0
+465,URB-754,URB-754,Non-salt,2,0,0,14,0,0,0,0,2,0,0,0,1,0,0,0,0,0,0,0,0
+466,(S)(+)-Chlorpheniramine maleate,(S)(+)-Chlorpheniramine maleate,Salt,5,1,0,11,0,0,0,0,2,1,2,0,1,2,0,0,0,0,0,0,0
+467,Clonazolam,Clonazolam,Non-salt,2,0,0,14,0,0,4,2,5,1,0,0,1,0,0,0,0,0,1,0,0
+468,Alpha-Pyrrolidinobutiophenone HCl,Alpha-Pyrrolidinobutiophenone HCl,Salt,8,0,0,6,0,1,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+469,MN-24,MN-24,Non-salt,5,0,0,18,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0,0,0
+470,"4-Hydroxy-N,N-Diisopropyltryptamine HCl","4-Hydroxy-N,N-Diisopropyltryptamine HCl",Unresolved,8,0,0,8,0,0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0
+471,Epiandrosterone,Epiandrosterone,Non-salt,18,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+472,O6-Acetylcodeine base,O6-Acetylcodeine base,Non-salt,11,1,0,6,1,0,3,2,2,0,0,2,1,1,0,0,0,0,0,0,0
+473,5-Fluoro-UR-144,5-Fluoro-UR-144,Non-salt,12,0,0,8,0,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0
+474,alpha-Lactose,alpha-Lactose,Non-salt,12,0,0,0,0,0,0,0,0,0,8,3,0,0,0,0,0,0,0,0,0
+475,Atomoxetine HCl,Atomoxetine HCl,Salt,5,0,0,12,0,0,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0
+476,4-Fluoro-ADB,4-Fluoro-ADB,Non-salt,11,0,0,7,1,0,0,1,1,1,0,0,0,1,0,0,1,0,0,0,0
+477,Caffeine,Caffeine,Non-salt,3,0,0,5,0,0,0,1,2,0,0,0,0,0,0,0,0,0,0,0,0
+478,"3,4-Methylenedioxy-N-ethylcathinone HCl","3,4-Methylenedioxy-N-ethylcathinone HCl",Unresolved,5,0,0,6,0,1,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+479,Fluorexetamine HCl,Fluorexetamine HCl,Salt,7,0,0,6,0,1,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0
+480,U-47700 HCl,U-47700 HCl,Salt,9,0,0,6,0,0,1,1,2,2,0,0,1,0,0,0,1,0,0,0,0
+481,Pyrovalerone,Pyrovalerone,Non-salt,9,0,0,6,0,1,0,0,2,0,0,0,1,0,0,0,0,0,0,0,0
+482,Melatonin,Melatonin,Non-salt,4,0,0,8,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0,0,0
+483,"N-Hydroxy-3,4-methylenedioxyamphetamine HCl","N-Hydroxy-3,4-methylenedioxyamphetamine HCl",Unresolved,4,0,0,6,0,0,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+484,5-Fluoro-SDB-005,5-Fluoro-SDB-005,Non-salt,5,0,0,17,1,0,0,1,1,1,0,0,0,1,0,0,0,0,0,0,0
+485,beta-cocaine HCl,beta-cocaine HCl,Unresolved,9,0,0,6,2,0,0,0,0,0,0,0,1,2,0,0,0,0,0,0,0
+486,BZP diHCl,BZP diHCl,Salt,5,0,0,6,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0
+487,"d,l-Norephedrine HCl","d,l-Norephedrine HCl",Salt,3,0,0,6,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0
+488,Carfentanil Citrate,Carfentanil Citrate,Salt,13,0,0,12,1,0,0,0,0,0,4,0,1,4,0,0,1,0,0,0,0
+489,(R)-(-)-Phenylephrine HCl,(R)-(-)-Phenylephrine HCl,Salt,3,0,0,6,0,0,0,1,0,0,2,0,1,0,0,0,0,0,0,0,0
+490,PCP HCl,PCP HCl,Salt,12,0,0,6,0,0,0,1,0,0,0,1,1,0,0,0,0,0,0,0,0
+491,Deschloroketamine HCl,Deschloroketamine HCl,Salt,6,0,0,6,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+492,Albuterol sulfate,Albuterol sulfate,Salt,14,0,0,12,0,0,2,2,4,0,6,0,2,0,0,0,0,0,0,0,0
+493,AM-2201 Indazole,AM-2201 Indazole,Non-salt,5,0,0,17,0,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0
+494,para-Fluoroacetyl fentanyl HCl,para-Fluoroacetyl fentanyl HCl,Salt,8,0,0,12,0,0,0,0,2,1,0,0,1,0,0,0,1,0,0,0,0
+495,MDA 19,MDA 19,Non-salt,6,0,0,14,0,0,2,1,3,0,2,0,0,0,0,0,0,0,0,0,0
+496,RCS-4,RCS-4,Non-salt,5,0,0,14,0,1,0,1,3,0,0,1,0,0,0,0,0,0,0,0,0
+497,5-APB HCl,5-APB HCl,Salt,3,0,0,8,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+498,cis-Cinnamoylcocaine base,cis-Cinnamoylcocaine base,Non-salt,9,1,0,6,2,0,0,0,0,0,0,0,1,2,0,0,0,0,0,0,0
+499,N-Ethylbuphedrone HCl,N-Ethylbuphedrone HCl,Unresolved,5,0,0,6,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+500,Nandrolone Undecanoate,Nandrolone Undecanoate,Non-salt,25,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+501,Methandrostenolone,Methandrostenolone,Non-salt,15,2,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+502,N-Ethylnorketamine HCl,N-Ethylnorketamine HCl,Salt,7,0,0,6,0,1,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0
+503,FDU-PB-22,FDU-PB-22,Non-salt,1,0,0,24,1,0,0,1,3,1,0,0,0,1,0,0,0,0,0,0,0
+504,JWH-210,JWH-210,Non-salt,7,0,0,18,0,1,0,1,3,0,1,0,0,0,0,0,0,0,0,0,0
+505,DOI HCl,DOI HCl,Salt,5,0,0,6,0,0,2,2,4,1,0,2,1,0,0,0,0,0,0,0,0
+506,Stearic acid,Stearic acid,Non-salt,17,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0
+507,Methandriol,Methandriol,Non-salt,18,1,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0
+508,Adinazolam,Adinazolam,Non-salt,4,0,0,14,0,0,3,2,5,1,0,0,1,0,0,0,0,0,0,0,0
+509,Racemorphan HBr,Racemorphan HBr,Salt,11,0,0,6,0,0,1,1,2,0,1,0,1,0,0,0,0,0,0,0,0
+510,p-bromofentanyl base,p-bromofentanyl base,Non-salt,9,0,0,12,0,0,0,0,2,1,0,0,1,0,0,0,1,0,0,0,0
+511,Tiletamine HCl,Tiletamine HCl,Salt,7,0,0,4,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+512,25I-NBOMe HCl,25I-NBOMe HCl,Salt,6,0,0,12,0,0,3,2,4,1,0,3,1,0,0,0,0,0,0,0,0
+513,Benocyclidine,Benocyclidine,Non-salt,11,0,0,8,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+514,Cyclopropyl fentanyl citrate,Cyclopropyl fentanyl citrate,Salt,13,0,0,12,0,0,0,0,0,0,4,0,1,3,0,0,1,0,0,0,0
+515,Diosgenin,Diosgenin,Non-salt,25,1,0,0,0,0,0,0,0,0,1,2,0,0,0,0,0,0,0,0,0
+516,Carbaryl,Carbaryl,Non-salt,1,0,0,10,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0
+517,Pravadoline,Pravadoline,Non-salt,8,0,0,14,0,1,2,1,3,0,0,2,1,0,0,0,0,0,0,0,0
+518,meta-Methoxy furanyl fentanyl HCl,meta-Methoxy furanyl fentanyl HCl,Unresolved,8,0,0,16,0,0,0,1,0,0,0,1,1,0,0,0,1,0,0,0,0
+519,Quetiapine hemifumarate,Quetiapine hemifumarate,Unresolved,8,1,0,12,1,0,2,0,0,0,1,1,2,2,0,0,0,0,0,0,0
+520,Ibogaine HCl,Ibogaine HCl,Salt,12,0,0,8,0,0,1,0,1,0,0,1,1,0,0,0,0,0,0,0,0
+521,alpha-PVP HCl,alpha-PVP HCl,Salt,8,0,0,6,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+522,4-Aminobenzoic acid,4-Aminobenzoic acid,Non-salt,0,0,0,6,0,0,0,0,2,0,1,0,1,1,0,0,0,0,0,0,0
+523,Buphedrone HCl,Buphedrone HCl,Salt,4,0,0,6,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+524,4-Fluoropentedrone HCl,4-Fluoropentedrone HCl,Salt,5,0,0,6,0,1,0,0,2,1,0,0,1,0,0,0,0,0,0,0,0
+525,N-ethyl Heptedrone HCl,N-ethyl Heptedrone HCl,Salt,8,0,0,6,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+526,Dimethylsulfone,Dimethylsulfone,Salt,3,0,0,14,1,0,0,1,1,0,0,0,3,1,0,0,0,0,0,0,0
+527,Nandrolone Phenylpropionate,Nandrolone Phenylpropionate,Non-salt,17,1,0,6,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+528,Naproxen,Naproxen,Salt,3,0,0,10,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+529,U-49900,U-49900,Salt,11,0,0,6,0,0,1,1,2,2,0,0,1,0,0,0,1,0,0,0,0
+530,Dehydroisoandrosterone,Dehydroisoandrosterone,Unresolved,16,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+531,N-Phenylethyl-4-piperidone,N-Phenylethyl-4-piperidone,Non-salt,6,0,0,6,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+532,Brorphine HCl,Brorphine HCl,Unresolved,7,0,0,13,0,0,1,0,2,1,1,0,1,0,0,0,0,0,0,0,0
+533,bk-MDDMA HCl,bk-MDDMA HCl,Salt,5,0,0,6,0,1,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+534,4-Chloropentedrone HCl,4-Chloropentedrone HCl,Unresolved,5,0,0,6,0,1,0,0,2,1,0,0,1,0,0,0,0,0,0,0,0
+535,5-Methoxy-alpha-methyltryptamine HCl,5-Methoxy-alpha-methyltryptamine HCl,Salt,4,0,0,8,0,0,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0
+536,3-fluoro PCP HCl,3-fluoro PCP HCl,Unresolved,11,0,0,6,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0
+537,alpha'-Methyl butyryl fentanyl HCl,alpha'-Methyl butyryl fentanyl HCl,Salt,11,0,0,12,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0
+538,Bufotenine monoxalate Hydrate,Bufotenine monoxalate Hydrate,Unresolved,4,0,0,8,0,0,0,0,1,0,1,0,1,0,0,0,0,0,0,0,0
+539,Fexofenadine HCl,Fexofenadine HCl,Salt,13,0,0,18,0,0,0,0,2,0,3,0,1,1,0,0,0,0,0,0,0
+540,Nordiazepam,Nordiazepam,Non-salt,1,0,0,12,0,0,7,7,8,1,1,0,0,0,0,0,0,0,0,0,0
+541,"[R,S]-d,l-N,N-dimethylamphetamine HCl","[R,S]-d,l-N,N-dimethylamphetamine HCl",Salt,5,0,0,6,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+542,"A796,260","A796,260",Non-salt,13,0,0,8,0,1,0,1,1,0,0,1,1,0,0,0,0,0,0,0,0
+543,Yohimbine HCl,Yohimbine HCl,Salt,12,0,0,8,1,0,1,0,0,0,1,0,1,1,0,0,0,0,0,0,0
+544,Benzoic acid,Benzoic acid,Non-salt,0,0,0,6,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0
+545,Papaverine HCl,Papaverine HCl,Salt,5,0,0,15,0,0,2,1,3,0,0,4,0,0,0,0,0,0,0,0,0
+546,2C-P HCl,2C-P HCl,Salt,7,0,0,6,0,0,2,2,4,0,0,2,1,0,0,0,0,0,0,0,0
+547,4-methyl-alpha-pyrrolidinopropiophenone HCl,4-methyl-alpha-pyrrolidinopropiophenone HCl,Salt,7,0,0,6,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+548,5-Chloro-AKB-48,5-Chloro-AKB-48,Non-salt,15,0,0,7,0,0,0,1,1,1,0,0,0,0,0,0,1,0,0,0,0
+549,2C-B-fly HCl,2C-B-fly HCl,Unresolved,6,0,0,6,0,0,6,6,6,1,0,2,1,0,0,0,0,0,0,0,0
+550,5-Fluoro-AKB-48,5-Fluoro-AKB-48,Non-salt,15,0,0,7,0,0,0,1,1,1,0,0,0,0,0,0,1,0,0,0,0
+551,Etonitazene,Etonitazene,Non-salt,9,0,0,13,0,0,1,0,2,0,0,1,2,0,0,0,0,0,1,0,0
+552,2-Fluoro-ADB,2-Fluoro-ADB,Non-salt,11,0,0,7,1,0,0,1,1,1,0,0,0,1,0,0,1,0,0,0,0
+553,3beta-Hydroxy-4-androstenone,3beta-Hydroxy-4-androstenone,Non-salt,16,1,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+554,AM2201,AM2201,Non-salt,5,0,0,18,0,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0
+555,SDB-005,SDB-005,Non-salt,5,0,0,14,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+556,"N-Ethyl-3,4-methylenedioxycathinone HCl","N-Ethyl-3,4-methylenedioxycathinone HCl",Salt,5,0,0,6,0,1,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+557,"2,3-Pentylone HCl","2,3-Pentylone HCl",Unresolved,6,0,0,6,0,1,2,1,0,0,0,2,1,0,0,0,0,0,0,0,0
+558,5-fluoro-MDMB-PINACA,5-fluoro-MDMB-PINACA,Non-salt,11,0,0,7,1,0,0,1,1,1,0,0,0,1,0,0,1,0,0,0,0
+559,Metonitazene Citrate,Metonitazene Citrate,Salt,11,0,0,13,0,0,1,0,2,0,4,1,2,3,0,0,0,0,1,0,0
+560,ACHMINACA,ACHMINACA,Non-salt,17,0,0,7,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0
+561,Lysergic acid diethylamide tartrate,Lysergic acid diethylamide tartrate,Salt,11,1,0,8,0,0,0,1,0,0,4,0,1,2,0,0,1,0,0,0,0
+562,LGD 4033,LGD 4033,Non-salt,7,0,0,6,0,0,1,1,2,6,1,0,1,0,0,0,0,1,0,0,0
+563,Methaqualone HCl,Methaqualone HCl,Salt,2,0,0,14,0,0,2,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+564,1-Dehydro epiandrosterone,1-Dehydro epiandrosterone,Non-salt,16,1,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+565,Quinidine HCl monohydrate,Quinidine HCl monohydrate,Salt,9,1,0,9,0,0,0,0,1,0,1,1,1,0,0,0,0,0,0,0,0
+566,a-PVP HCl,a-PVP HCl,Salt,8,0,0,6,0,1,0,0,2,1,0,0,1,0,0,0,0,0,0,0,0
+567,25H-NBOH HCl,25H-NBOH HCl,Salt,5,0,0,12,0,0,2,1,2,0,1,2,1,0,0,0,0,0,0,0,0
+568,2-Fluoromethamphetamine HCl,2-Fluoromethamphetamine HCl,Salt,4,0,0,6,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0
+569,Butorphanol tartrate,Butorphanol tartrate,Salt,17,0,0,6,0,0,1,1,2,0,6,0,1,2,0,0,0,0,0,0,0
+570,Benzocaine,Benzocaine,Non-salt,2,0,0,6,1,0,0,0,2,0,0,0,1,1,0,0,0,0,0,0,0
+571,MMB-FUBICA,MMB-FUBICA,Non-salt,6,0,0,14,1,0,0,1,3,1,1,0,0,1,0,0,0,0,0,0,0
+572,Xylazine HCl,Xylazine HCl,Salt,5,0,0,6,0,0,2,1,0,0,0,0,1,0,0,0,0,0,0,0,0
+573,5-Bromo-UR-144,5-Bromo-UR-144,Non-salt,12,0,0,8,0,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0
+574,"3,4-methylenedioxy-alpha-cyclohexylaminopropiophenone HCl","3,4-methylenedioxy-alpha-cyclohexylaminopropiophenone HCl",Salt,9,0,0,6,0,1,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+575,4-Fluoro-PVP HCl,4-Fluoro-PVP HCl,Unresolved,9,0,0,6,0,1,1,1,2,1,0,0,1,0,0,0,0,0,0,0,0
+576,Isobutyryl fentanyl HCl,Isobutyryl fentanyl HCl,Salt,10,0,0,12,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0
+577,"3,4-Methylenedioxy-N,N-dimethylcathinone HCl","3,4-Methylenedioxy-N,N-dimethylcathinone HCl",Salt,5,0,0,6,0,1,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+578,Citalopram HBr,Citalopram HBr,Salt,7,0,0,12,0,0,1,1,4,1,0,1,1,0,0,0,0,1,0,0,0
+579,Etaqualone HCl,Etaqualone HCl,Salt,3,0,0,14,0,0,2,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+580,4-Fluoro PV8 HCl,4-Fluoro PV8 HCl,Salt,11,0,0,6,0,1,0,0,2,1,0,0,1,0,0,0,0,0,0,0,0
+581,3-Methylmethcathinone HCl,3-Methylmethcathinone HCl,Salt,4,0,0,6,0,1,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0
+582,ortho-Methyl cyclopropyl fentanyl HCl,ortho-Methyl cyclopropyl fentanyl HCl,Salt,11,0,0,12,0,0,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0
+583,5-Fluoro-CUMYL-PINACA,5-Fluoro-CUMYL-PINACA,Non-salt,8,0,0,13,0,0,0,1,1,1,0,0,0,0,0,0,1,0,0,0,0
+584,Salicylic acid,Salicylic acid,Non-salt,0,0,0,6,0,0,1,0,0,0,2,0,0,1,0,0,0,0,0,0,0
+585,Isonicotinamide,Isonicotinamide,Non-salt,0,0,0,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+586,ortho-Fluoro furanyl fentanyl HCl,ortho-Fluoro furanyl fentanyl HCl,Salt,7,0,0,16,0,0,1,0,0,1,0,0,1,0,0,0,1,0,0,0,0
+587,para-Chloroisobutyryl fentanyl HCl,para-Chloroisobutyryl fentanyl HCl,Salt,10,0,0,12,0,0,0,0,2,1,0,0,1,0,0,0,1,0,0,0,0
+588,PX-1,PX-1,Non-salt,7,0,0,14,0,0,0,1,1,1,2,0,0,0,0,0,0,0,0,0,0
+589,"3,4-Dimethoxyamphetamine HCl","3,4-Dimethoxyamphetamine HCl",Salt,5,0,0,6,0,0,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+590,Yangonin,Yangonin,Non-salt,2,1,0,11,0,0,0,1,2,0,0,2,0,0,0,0,0,0,0,0,0
+591,Mexedrone HCl,Mexedrone HCl,Unresolved,5,0,0,6,0,1,0,0,2,0,0,1,1,0,0,0,0,0,0,0,0
+592,Pyridoxine HCl,Pyridoxine HCl,Unresolved,15,0,0,5,0,0,3,2,2,0,11,0,0,5,0,0,0,0,0,0,0
+593,Benzoylbenzyl fentanyl HCl,Benzoylbenzyl fentanyl HCl,Unresolved,6,0,0,18,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0
+594,Ocfentanil HCl,Ocfentanil HCl,Salt,9,0,0,12,0,0,1,0,0,1,0,1,1,0,0,0,1,0,0,0,0
+595,"N,N-Dimethylamphetamine HCl-02)","N,N-Dimethylamphetamine HCl-02)",Salt,5,0,0,6,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+596,MMB 2201,MMB 2201,Non-salt,10,0,0,8,1,0,0,1,1,1,1,0,0,1,0,0,0,0,0,0,0
+597,Flubromazepam,Flubromazepam,Non-salt,1,0,0,12,0,0,2,1,2,2,1,0,0,0,0,0,0,0,0,0,0
+598,4-chloro-N-isopropylcathinone HCl,4-chloro-N-isopropylcathinone HCl,Salt,5,0,0,6,0,1,0,0,2,1,0,0,1,0,0,0,0,0,0,0,0
+599,ortho-Fluorobutyryl fentanyl HCl,ortho-Fluorobutyryl fentanyl HCl,Unresolved,10,0,0,12,0,0,1,0,0,1,0,0,1,0,0,0,1,0,0,0,0
+600,L-Isoleucine,L-Isoleucine,Non-salt,8,0,0,0,0,0,0,0,0,0,2,1,1,1,0,0,0,0,0,0,0
+601,4-Chloro-alpha-PVP HCl,4-Chloro-alpha-PVP HCl,Salt,8,0,0,6,0,1,0,0,2,1,0,0,1,0,0,0,0,0,0,0,0
+602,"(1R,2S)-(-)-N-Methylephedrine base","(1R,2S)-(-)-N-Methylephedrine base",Unresolved,5,0,0,6,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+603,"3,4-Methylenedioxymethamphetamine methylene homolog HCl","3,4-Methylenedioxymethamphetamine methylene homolog HCl",Salt,6,0,0,6,0,0,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+604,JWH-018 adamantyl-carboxamide,JWH-018 adamantyl-carboxamide,Non-salt,15,0,0,8,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+605,"1,3-Dimethylamylamine HCl","1,3-Dimethylamylamine HCl",Salt,7,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+606,Codeine HCl dihydrate,Codeine HCl dihydrate,Salt,10,1,0,6,0,0,3,2,2,0,1,2,1,0,0,0,0,0,0,0,0
+607,Testosterone Caproate,Testosterone Caproate,Non-salt,21,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+608,4-Methoxy-N-Ethylcathinone HCl,4-Methoxy-N-Ethylcathinone HCl,Unresolved,5,0,0,6,0,1,0,0,2,0,0,1,1,0,0,0,0,0,0,0,0
+609,N-benzyl meta-fluoro Norfentanyl HCl,N-benzyl meta-fluoro Norfentanyl HCl,Salt,8,0,0,12,0,0,0,1,0,1,0,0,1,0,0,0,1,0,0,0,0
+610,2C-B HCl,2C-B HCl,Salt,3,0,0,6,0,1,2,2,4,1,0,2,1,0,0,0,0,0,0,0,0
+611,Cyclobenzaprine HCl,Cyclobenzaprine HCl,Salt,4,2,0,12,0,0,2,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+612,"d,l-Methamphetamine HCl","d,l-Methamphetamine HCl",Salt,4,0,0,6,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+613,4-Hydroxy MET,4-Hydroxy MET,Non-salt,5,0,0,8,0,0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0
+614,Metodesnitazene base,Metodesnitazene base,Salt,8,0,0,13,0,0,1,0,2,0,0,1,1,0,0,0,0,0,0,0,0
+615,Tryptamine,Tryptamine,Non-salt,2,0,0,8,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+616,Tenocyclidine HCl,Tenocyclidine HCl,Unresolved,11,0,0,4,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+617,Desalkylgidazepam,Desalkylgidazepam,Non-salt,1,0,0,12,0,0,7,7,8,1,1,0,0,0,0,0,0,0,0,0,0
+618,D-Arabinose,D-Arabinose,Non-salt,4,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0,0,0,0,0,0
+619,t-boc Methamphetamine,t-boc Methamphetamine,Non-salt,8,0,0,6,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+620,3-Fluoroamphetamine HCl,3-Fluoroamphetamine HCl,Salt,3,0,0,6,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0
+621,"[R]-(-)-N,N-Dimethylamphetamine HCl","[R]-(-)-N,N-Dimethylamphetamine HCl",Salt,5,0,0,6,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+622,3-Chloromethcathinone HCl,3-Chloromethcathinone HCl,Salt,3,0,0,6,0,1,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0
+623,alpha-Ethylaminohexanophenone HCl,alpha-Ethylaminohexanophenone HCl,Salt,7,0,0,6,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+624,EG-2201,EG-2201,Non-salt,5,0,0,22,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+625,dihydro-PPP HCl,dihydro-PPP HCl,Salt,7,0,0,6,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0
+626,Codeine Base,Codeine Base,Non-salt,10,1,0,6,0,0,3,2,2,0,1,2,1,0,0,0,0,0,0,0,0
+627,5-Fluoro AEB,5-Fluoro AEB,Non-salt,11,0,0,7,1,0,0,1,1,1,0,0,0,1,0,0,1,0,0,0,0
+628,Norephedrine HCl,Norephedrine HCl,Salt,6,0,0,6,0,0,0,0,2,0,1,0,1,0,0,0,0,0,0,0,0
+629,Aspirin,Aspirin,Non-salt,1,0,0,6,1,0,1,0,0,0,1,0,0,2,0,0,0,0,0,0,0
+630,"2,3-MDMA HCl","2,3-MDMA HCl",Salt,5,0,0,6,0,0,2,1,0,0,0,2,1,0,0,0,0,0,0,0,0
+631,N-Butyl pentylone HCl,N-Butyl pentylone HCl,Salt,9,0,0,6,0,1,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+632,4-methyl-alpha-ethylaminopentiophenone HCl,4-methyl-alpha-ethylaminopentiophenone HCl,Salt,7,0,0,6,0,1,0,0,2,0,0,0,1,0,0,0,0,0,0,0,0
+633,"5-Acetoxy-N,N-Dimethyltryptamine Oxalate","5-Acetoxy-N,N-Dimethyltryptamine Oxalate",Unresolved,5,0,0,8,1,0,0,0,1,0,0,0,1,1,0,0,0,0,0,0,0
+634,Inositol,Inositol,Non-salt,6,0,0,0,0,0,0,0,0,0,5,0,0,0,0,0,0,0,0,0,0
+635,AFUBIATA,AFUBIATA,Non-salt,12,0,0,14,0,0,0,1,3,1,1,0,0,0,0,0,0,0,0,0,0
+636,Methylepitiostanol,Methylepitiostanol,Non-salt,20,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+637,"2,3-Methylenedioxypyrovalerone HCl","2,3-Methylenedioxypyrovalerone HCl",Salt,9,0,0,6,0,1,2,1,0,0,0,2,1,0,0,0,0,0,0,0,0
+638,5-Fluoropentyl-3-pyridinoylindole HCl,5-Fluoropentyl-3-pyridinoylindole HCl,Salt,5,0,0,13,0,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0
+639,2-fluoro-2-oxo-PCE HCl,2-fluoro-2-oxo-PCE HCl,Salt,7,0,0,6,0,1,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0
+640,Acetaminophen,Acetaminophen,Non-salt,1,0,0,6,0,0,0,0,2,0,2,0,0,0,0,0,0,0,0,0,0
+641,Diisopropyltryptamine HCl,Diisopropyltryptamine HCl,Unresolved,8,0,0,8,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+642,AM679,AM679,Non-salt,5,0,0,14,0,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0
+643,"1,4-Butanediol","1,4-Butanediol",Non-salt,4,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0
+644,4-MPBP HCl,4-MPBP HCl,Unresolved,8,0,0,6,0,1,0,0,2,0,0,0,1,0,0,0,0,0,0,0,0
+645,para-Fluoro fentanyl HCl,para-Fluoro fentanyl HCl,Unresolved,9,0,0,12,0,0,0,0,2,1,0,0,1,0,0,0,1,0,0,0,0
+646,Theophylline,Theophylline,Non-salt,2,0,0,5,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+647,4-fluoro MDMB-BUTICA,4-fluoro MDMB-BUTICA,Non-salt,10,0,0,8,1,0,0,1,1,0,2,0,0,1,0,0,0,0,0,0,0
+648,5-Fluoro-MDMB-PICA,5-Fluoro-MDMB-PICA,Non-salt,10,0,0,8,0,0,0,1,1,1,2,0,0,1,0,0,0,0,0,0,0
+649,"5,5-Diphenylhydantoin","5,5-Diphenylhydantoin",Non-salt,3,0,0,12,0,0,0,0,0,0,0,0,0,1,0,0,2,0,0,0,0
+650,Pentedrone HCl,Pentedrone HCl,Salt,5,0,0,6,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+651,Benzidine,Benzidine,Non-salt,0,0,0,12,0,0,0,0,4,0,0,0,2,0,0,0,0,0,0,0,0
+652,Metizolam,Metizolam,Non-salt,3,0,0,12,0,0,3,2,3,1,0,0,0,0,0,0,0,0,0,0,0
+653,l-Ephedrine levulinate,l-Ephedrine levulinate,Non-salt,7,0,0,6,1,1,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0
+654,Phenobarbital,Phenobarbital,Non-salt,3,0,0,6,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0
+655,Lidocaine HCl monohydrate,Lidocaine HCl monohydrate,Salt,7,0,0,6,0,0,2,1,0,0,1,0,1,0,0,0,0,0,0,0,0
+656,2-Methyl-N-Ethylcathinone HCl,2-Methyl-N-Ethylcathinone HCl,Salt,5,0,0,6,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+657,"3,4-methylenedioxy-alpha-PHP HCl","3,4-methylenedioxy-alpha-PHP HCl",Salt,10,0,0,6,0,1,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+658,06-Monoacetylmorphine HCl Trihydrate,06-Monoacetylmorphine HCl Trihydrate,Salt,10,1,0,6,1,0,3,2,2,0,1,1,1,1,0,0,0,0,0,0,0
+659,Nicotinic acid,Nicotinic acid,Non-salt,0,0,0,5,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0
+660,4-Anilinopiperidine,4-Anilinopiperidine,Non-salt,13,0,0,18,0,0,1,4,2,8,0,0,2,1,0,0,0,0,0,0,0
+661,FUB-AMB,FUB-AMB,Non-salt,6,0,0,13,1,0,0,1,3,1,0,0,0,1,0,0,1,0,0,0,0
+662,Clorazepate Dipotassium,Clorazepate Dipotassium,Salt,1,0,0,12,0,0,1,1,2,1,0,0,0,0,0,0,0,0,0,0,0
+663,Trenbolone Enanthate,Trenbolone Enanthate,Non-salt,17,3,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+664,4-Fluoro MDMB-BUTINACA,4-Fluoro MDMB-BUTINACA,Non-salt,9,0,0,7,0,0,1,0,0,1,1,0,0,1,0,0,1,0,0,0,0
+665,Fentanyl citrate,Fentanyl citrate,Salt,12,0,0,12,0,0,0,0,0,0,4,0,1,3,0,0,1,0,0,0,0
+666,Sibutramine HCl Monohydrate,Sibutramine HCl Monohydrate,Salt,11,0,0,6,0,0,0,0,2,1,0,0,1,0,0,0,0,0,0,0,0
+667,Dextrose anhydrous,Dextrose anhydrous,Non-salt,5,0,0,0,0,0,0,0,0,0,5,0,0,0,1,0,0,0,0,0,0
+668,Ethyleneoxynitazene citrate,Ethyleneoxynitazene citrate,Salt,12,0,0,13,0,0,2,1,2,0,4,1,2,3,0,0,0,0,1,0,0
+669,Fluoxetine HCl,Fluoxetine HCl,Unresolved,5,1,0,12,0,0,0,0,2,3,2,1,1,2,0,0,0,0,0,0,0
+670,alpha-PPP HCl,alpha-PPP HCl,Salt,6,0,0,6,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+671,AB-FUBICA,AB-FUBICA,Non-salt,5,0,0,14,0,0,0,1,3,1,2,0,0,0,0,0,0,0,0,0,0
+672,6-Methoxy Methylone HCl,6-Methoxy Methylone HCl,Salt,5,0,0,6,0,1,2,2,4,0,0,3,1,0,0,0,0,0,0,0,0
+673,2C-B BZP diHCl,2C-B BZP diHCl,Salt,7,0,0,6,0,0,2,2,4,1,0,2,2,0,0,0,0,0,0,0,0
+674,d-Propoxyphene HCl,d-Propoxyphene HCl,Salt,9,0,0,12,1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0
+675,25H-NBOMe HCl,25H-NBOMe HCl,Salt,6,0,0,12,0,0,2,1,2,0,0,3,1,0,0,0,0,0,0,0,0
+676,Morphine Base Monohydrate,Morphine Base Monohydrate,Non-salt,9,1,0,6,0,0,3,2,2,0,2,1,1,0,0,0,0,0,0,0,0
+677,para-Chlorofentanyl HCl,para-Chlorofentanyl HCl,Salt,7,0,0,12,0,0,0,0,2,1,0,0,2,0,0,0,0,0,0,0,0
+678,JWH-122,JWH-122,Non-salt,6,0,0,18,0,1,0,1,3,0,0,0,0,0,0,0,0,0,0,0,0
+679,JWH-249,JWH-249,Non-salt,6,0,0,14,0,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0
+680,N-Ethyl hexylone HCl,N-Ethyl hexylone HCl,Salt,8,0,0,6,0,1,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+681,PTHP HCl,PTHP HCl,Salt,10,0,0,6,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+682,alpha-Pyrrolidino-2-phenylacetophenone HCl,alpha-Pyrrolidino-2-phenylacetophenone HCl,Salt,5,0,0,12,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+683,"1,4-Dibenzylpiperazine diHCl","1,4-Dibenzylpiperazine diHCl",Salt,6,0,0,12,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0
+684,Diazepam,Diazepam,Non-salt,2,0,0,12,0,0,1,1,2,1,0,0,0,0,0,0,1,0,0,0,0
+685,Ethanolamine HCl,Ethanolamine HCl,Salt,2,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0
+686,2-Fluoroethcathinone HCl,2-Fluoroethcathinone HCl,Unresolved,4,0,0,6,0,1,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0
+687,Lisdexamfetamine mesylate,Lisdexamfetamine mesylate,Salt,10,0,0,6,0,0,0,0,0,0,1,0,2,0,0,0,0,0,0,0,0
+688,Levamisole HCl,Levamisole HCl,Unresolved,8,0,0,6,0,0,0,0,0,0,2,0,1,2,0,0,0,0,0,0,0
+689,alpha-Benzyl-N-methylphenethylamine HCl,alpha-Benzyl-N-methylphenethylamine HCl,Unresolved,4,0,0,12,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+690,Dimethazine,Dimethazine,Non-salt,40,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0
+691,JWH-019,JWH-019,Non-salt,6,0,0,18,0,1,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+692,Estazolam,Estazolam,Non-salt,1,0,0,14,0,0,2,1,3,1,0,0,0,0,0,0,0,0,0,0,0
+693,2-Fluoro deschloroketamine HCl,2-Fluoro deschloroketamine HCl,Salt,6,0,0,6,0,1,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0
+694,"N,N-dimethylpentylone HCl","N,N-dimethylpentylone HCl",Salt,7,0,0,6,0,1,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+695,Ketamine HCl,Ketamine HCl,Salt,6,0,0,6,0,1,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0
+696,25I-NB3OMe HCl,25I-NB3OMe HCl,Salt,6,0,0,12,0,0,2,3,4,1,0,3,1,0,0,0,0,0,0,0,0
+697,Diclofenac sodium,Diclofenac sodium,Salt,1,0,0,12,0,0,3,1,0,2,0,0,1,0,0,0,0,0,0,0,0
+698,MAB-CHMINACA,MAB-CHMINACA,Non-salt,12,0,0,7,0,0,0,1,1,0,1,0,0,0,0,0,1,0,0,0,0
+699,para-Methylcyclopropylfentanyl HCl,para-Methylcyclopropylfentanyl HCl,Unresolved,11,0,0,12,0,0,0,0,2,0,0,0,1,0,0,0,1,0,0,0,0
+700,APP-BUTINACA,APP-BUTINACA,Non-salt,6,0,0,13,0,0,0,1,1,0,1,0,0,0,0,0,1,0,0,0,0
+701,Nandrolone Acetate,Nandrolone Acetate,Non-salt,16,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+702,Boldenone Cypionate,Boldenone Cypionate,Non-salt,21,2,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+703,Testosterone,Testosterone,Non-salt,23,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+704,Famotidine,Famotidine,Non-salt,3,0,0,3,0,0,0,1,1,0,0,0,4,0,0,0,0,0,0,0,0
+705,4-Bromomethcathinone HCl,4-Bromomethcathinone HCl,Salt,3,0,0,6,0,1,0,0,2,1,0,0,1,0,0,0,0,0,0,0,0
+706,t-boc 4-fluoro AP,t-boc 4-fluoro AP,Non-salt,7,0,0,6,0,0,0,0,2,1,1,1,0,0,0,0,0,0,0,0,0
+707,JWH-250,JWH-250,Non-salt,7,0,0,14,0,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0,0
+708,Androstadiendione,Androstadiendione,Non-salt,14,2,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+709,Acryl fentanyl HCl,Acryl fentanyl HCl,Salt,7,1,0,12,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0
+710,N-Propyl hexylone HCl,N-Propyl hexylone HCl,Salt,9,0,0,6,0,1,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+711,4-Fluoroisobutyrylfentanyl HCl,4-Fluoroisobutyrylfentanyl HCl,Unresolved,10,0,0,12,0,0,0,0,2,1,0,0,1,0,0,0,1,0,0,0,0
+712,5-Fluoro ABICA,5-Fluoro ABICA,Non-salt,9,0,0,8,0,0,0,1,1,1,2,0,0,0,0,0,0,0,0,0,0
+713,Butylone HCl,Butylone HCl,Salt,5,0,0,6,0,1,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+714,Psilocin,Psilocin,Non-salt,4,0,0,8,0,0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0
+715,MDMB-CHMICA,MDMB-CHMICA,Non-salt,13,0,0,8,1,0,0,1,1,0,1,0,0,1,0,0,0,0,0,0,0
+716,Crotonyl fentanyl,Crotonyl fentanyl,Non-salt,8,1,0,12,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0
+717,Methoxetamine HCl,Methoxetamine HCl,Salt,8,0,0,6,0,1,0,1,0,0,0,1,1,0,0,0,0,0,0,0,0
+718,para-fluorobutyryl fentanyl HCl,para-fluorobutyryl fentanyl HCl,Salt,10,0,0,12,0,0,0,0,2,1,0,0,1,0,0,0,1,0,0,0,0
+719,sec-butonitazene citrate,sec-butonitazene citrate,Salt,14,0,0,13,0,0,1,0,2,0,4,1,2,3,0,0,0,0,1,0,0
+720,5-Fluoro-SDB-005 indole,5-Fluoro-SDB-005 indole,Non-salt,5,0,0,18,1,0,0,1,1,1,0,0,0,1,0,0,0,0,0,0,0
+721,Chlorzoxazone,Chlorzoxazone,Non-salt,0,0,0,7,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0
+722,Cocaine Base,Cocaine Base,Non-salt,9,0,0,6,2,0,0,0,0,0,0,0,1,2,0,0,0,0,0,0,0
+723,"2R,4S-2-Methyl fentanyl HCl","2R,4S-2-Methyl fentanyl HCl",Salt,10,0,0,12,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0
+724,N-propionyl norfentanyl,N-propionyl norfentanyl,Non-salt,9,0,0,6,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0
+725,ADB-BUTINACA,ADB-BUTINACA,Non-salt,9,0,0,7,0,0,0,1,1,0,1,0,0,0,0,0,1,0,0,0,0
+726,N-Methyl 2C-H HCl,N-Methyl 2C-H HCl,Salt,5,0,0,6,0,0,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+727,FUB-AKB-48,FUB-AKB-48,Non-salt,11,0,0,13,0,0,0,1,3,1,0,0,0,0,0,0,1,0,0,0,0
+728,Pregabalin,Pregabalin,Non-salt,7,0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0
+729,4-Fluoroisocathinone HCl,4-Fluoroisocathinone HCl,Salt,2,0,0,6,0,1,0,0,2,1,0,0,1,0,0,0,0,0,0,0,0
+730,Heroin Base,Heroin Base,Non-salt,11,1,0,6,2,0,3,2,2,0,0,1,1,2,0,0,0,0,0,0,0
+731,Beta-Hydroxythiofentanyl HCl,Beta-Hydroxythiofentanyl HCl,Salt,9,0,0,10,0,0,0,0,0,0,1,0,1,0,0,0,1,0,0,0,0
+732,d-Methamphetamine HCl,d-Methamphetamine HCl,Salt,4,0,0,6,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+733,O3-Monoacetylmorphine Sulfamate,O3-Monoacetylmorphine Sulfamate,Non-salt,10,1,0,6,1,0,3,2,2,0,1,1,1,1,0,0,0,0,0,0,0
+734,Bromodiphenhydramine HCl,Bromodiphenhydramine HCl,Salt,5,0,0,12,0,0,0,0,2,1,0,1,1,0,0,0,0,0,0,0,0
+735,N-benzyl para-fluoro norfentanyl HCl,N-benzyl para-fluoro norfentanyl HCl,Salt,8,0,0,12,0,0,0,0,2,1,0,0,1,0,0,0,1,0,0,0,0
+736,Guaifenesin,Guaifenesin,Non-salt,4,0,0,6,0,0,1,0,0,0,2,2,0,0,0,0,0,0,0,0,0
+737,Butonitazene,Butonitazene,Non-salt,11,0,0,13,0,0,1,0,2,0,0,1,2,0,0,0,0,0,1,0,0
+738,bk-DMBDB HCl,bk-DMBDB HCl,Salt,6,0,0,6,0,1,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+739,Brucine,Brucine,Non-salt,14,1,0,6,0,0,2,2,4,0,0,3,1,0,0,0,1,0,0,0,0
+740,N-pyrrolidino etonitazene,N-pyrrolidino etonitazene,Non-salt,9,0,0,13,0,0,1,0,2,0,0,1,2,0,0,0,0,0,1,0,0
+741,4-chlorobenzophenone,4-chlorobenzophenone,Non-salt,0,0,0,12,0,1,0,0,4,1,0,0,1,0,0,0,0,0,0,0,0
+742,Lorazepam,Lorazepam,Non-salt,1,0,0,12,0,0,2,1,2,2,2,0,0,0,0,0,0,0,0,0,0
+743,Cannabidiol,Cannabidiol,Non-salt,11,2,0,6,0,0,2,3,2,0,2,0,0,0,0,0,0,0,0,0,0
+744,Phentermine HCl,Phentermine HCl,Salt,4,0,0,6,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+745,ketazolam,ketazolam,Non-salt,4,1,0,12,0,0,1,1,2,1,0,1,0,0,0,0,2,0,0,0,0
+746,(+)-Pseudoephedrine HCl,(+)-Pseudoephedrine HCl,Unresolved,8,0,0,12,0,0,1,0,0,0,3,2,1,0,0,0,0,0,0,0,0
+747,"d,l-Homatropine HBr","d,l-Homatropine HBr",Non-salt,9,0,0,6,1,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,0
+748,Pentylone HCl,Pentylone HCl,Salt,6,0,0,6,0,1,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+749,Methenolone,Methenolone,Non-salt,23,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+750,2-Fluoroamphetamine HCl,2-Fluoroamphetamine HCl,Unresolved,3,0,0,6,0,0,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0
+751,2-Methylmethcathinone HCl,2-Methylmethcathinone HCl,Salt,4,0,0,6,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+752,AM1220,AM1220,Non-salt,7,0,0,18,0,1,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0
+753,25B-NBOMe HCl,25B-NBOMe HCl,Salt,6,0,0,12,0,0,3,2,4,1,0,3,1,0,0,0,0,0,0,0,0
+754,2-Ethylmethcathinone HCl,2-Ethylmethcathinone HCl,Salt,5,0,0,6,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+755,Methiopropamine HCl,Methiopropamine HCl,Salt,4,0,0,4,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+756,2'-Fluoro ortho-fluorofentanyl HCl,2'-Fluoro ortho-fluorofentanyl HCl,Salt,9,0,0,12,0,0,2,0,0,2,0,0,1,0,0,0,1,0,0,0,0
+757,Midazolam,Midazolam,Non-salt,2,0,0,15,0,0,4,2,5,2,0,0,0,0,0,0,0,0,0,0,0
+758,"2,5-Dimethoxyamphetamine HCl","2,5-Dimethoxyamphetamine HCl",Unresolved,5,0,0,6,0,0,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+759,SDB-006,SDB-006,Non-salt,5,0,0,14,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0
+760,Benzoyl fentanyl HCl,Benzoyl fentanyl HCl,Unresolved,7,0,0,18,0,0,6,6,6,0,0,0,1,0,0,0,1,0,0,0,0
+761,d-Amphetamine Sulfate,d-Amphetamine Sulfate,Salt,3,0,0,6,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+762,2C-D HCl,2C-D HCl,Salt,5,0,0,6,0,0,2,2,4,0,0,2,1,0,0,0,0,0,0,0,0
+763,Heptanoyl fentanyl HCl,Heptanoyl fentanyl HCl,Salt,13,0,0,12,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0
+764,"N-(2-Methoxyethyl)-3,4-methylenedioxyamphetamine HCl","N-(2-Methoxyethyl)-3,4-methylenedioxyamphetamine HCl",Unresolved,7,0,0,6,0,0,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+765,Phenazepam,Phenazepam,Non-salt,1,0,0,12,0,0,2,1,2,2,1,0,0,0,0,0,0,0,0,0,0
+766,Codeine Sulfate,Codeine Sulfate,Salt,20,2,0,12,0,0,6,4,4,0,2,4,2,0,0,0,0,0,0,0,0
+767,Phenylpiracetam,Phenylpiracetam,Non-salt,4,0,0,6,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0
+768,Salvinorin A,Salvinorin A,Non-salt,15,0,0,4,3,1,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0
+769,Fumaric acid,Fumaric acid,Non-salt,0,1,0,0,0,0,0,0,0,0,2,0,0,2,0,0,0,0,0,0,0
+770,"3,4-Methylenedioxypyrovalerone HCl","3,4-Methylenedioxypyrovalerone HCl",Salt,9,0,0,6,0,1,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+771,PB-22,PB-22,Non-salt,1,0,0,23,1,0,0,1,3,1,0,0,0,1,0,0,0,0,0,0,0
+772,Dromostanolone Enanthate,Dromostanolone Enanthate,Non-salt,25,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+773,3-Naphthoylindole,3-Naphthoylindole,Non-salt,1,0,0,18,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+774,Boldenone Acetate,Boldenone Acetate,Non-salt,15,2,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+775,"2,4,5-Trimethoxyamphetamine HCl","2,4,5-Trimethoxyamphetamine HCl",Salt,6,0,0,6,0,0,2,2,4,0,0,3,1,0,0,0,0,0,0,0,0
+776,4-Fluoroamphetamine HCl,4-Fluoroamphetamine HCl,Salt,3,0,0,6,0,0,0,0,2,1,0,0,1,0,0,0,0,0,0,0,0
+777,Meprobamate,Meprobamate,Non-salt,7,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0,0,0,0,0
+778,Chlorodehydromethyltestosterone,Chlorodehydromethyltestosterone,Non-salt,15,2,0,0,0,1,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0
+779,Ethyl vanillin,Ethyl vanillin,Non-salt,2,0,0,6,0,0,1,1,2,0,1,1,0,0,1,0,0,0,0,0,0
+780,EMB-FUBINACA,EMB-FUBINACA,Non-salt,7,0,0,13,1,0,0,1,3,1,0,0,0,1,0,0,1,0,0,0,0
+781,Hydromorphone HCl),Hydromorphone HCl),Salt,10,0,0,6,0,1,3,2,2,0,1,1,1,0,0,0,0,0,0,0,0
+782,5-MAPB HCl,5-MAPB HCl,Salt,4,0,0,8,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+783,5-Chloro-AB-PINACA,5-Chloro-AB-PINACA,Non-salt,9,0,0,7,0,0,0,1,1,1,1,0,0,0,0,0,1,0,0,0,0
+784,meta-Fluoro furanyl fentanyl HCl,meta-Fluoro furanyl fentanyl HCl,Salt,7,0,0,16,0,0,0,1,0,1,0,0,1,0,0,0,1,0,0,0,0
+785,JWH-022,JWH-022,Non-salt,3,1,0,18,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0
+786,"Androsta-3,5-diene-7,17-dione","Androsta-3,5-diene-7,17-dione",Non-salt,13,2,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+787,Isovaleryl fentanyl HCl,Isovaleryl fentanyl HCl,Salt,11,0,0,12,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0
+788,MN-18,MN-18,Non-salt,5,0,0,17,0,0,0,1,1,1,0,0,0,0,0,0,1,0,0,0,0
+789,25I-NB4OMe HCl,25I-NB4OMe HCl,Salt,6,0,0,12,0,0,2,2,6,1,0,3,1,0,0,0,0,0,0,0,0
+790,MBZP HCl,MBZP HCl,Salt,6,0,0,6,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0
+791,PV-8 HCl,PV-8 HCl,Unresolved,11,0,0,6,0,1,0,0,2,0,0,1,1,0,0,0,0,0,0,0,0
+792,Clonazepam,Clonazepam,Non-salt,1,0,0,12,0,0,2,1,2,1,1,0,1,0,0,0,0,0,1,0,0
+793,"3,4-MDDMA HCl","3,4-MDDMA HCl",Salt,6,0,0,6,0,0,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+794,"4-Acetoxy-N,N-Dimethyltryptamine Oxalate","4-Acetoxy-N,N-Dimethyltryptamine Oxalate",Unresolved,5,0,0,8,1,0,0,1,0,0,0,0,1,1,0,0,0,0,0,0,0
+795,AB-FUBINACA 3-fluorobenzyl isomer,AB-FUBINACA 3-fluorobenzyl isomer,Non-salt,5,0,0,13,0,0,0,2,1,1,1,0,0,0,0,0,1,0,0,0,0
+796,N-ethylcathinone HCl,N-ethylcathinone HCl,Unresolved,5,0,0,6,0,1,0,0,2,0,0,1,1,0,0,0,0,0,0,0,0
+797,Nandrolone Decanoate,Nandrolone Decanoate,Non-salt,24,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+798,Acetylfentanyl HCl,Acetylfentanyl HCl,Salt,8,0,0,12,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0
+799,Ergonovine maleate,Ergonovine maleate,Salt,8,2,0,8,0,0,0,1,0,0,4,0,1,2,0,0,0,0,0,0,0
+800,Diphenoxylate HCl),Diphenoxylate HCl),Salt,10,0,0,18,1,0,0,0,0,0,0,0,1,1,0,0,0,1,0,0,0
+801,Bromazolam,Bromazolam,Non-salt,2,0,0,14,0,0,3,2,5,1,0,0,0,0,0,0,0,0,0,0,0
+802,N-ethylamphetamine HCl,N-ethylamphetamine HCl,Salt,5,0,0,6,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+803,2-Fluoroisocathinone HCl,2-Fluoroisocathinone HCl,Unresolved,2,0,0,6,0,1,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0
+804,Valeryl fentanyl HCl,Valeryl fentanyl HCl,Salt,11,0,0,12,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0
+805,Zolazepam HCl,Zolazepam HCl,Salt,4,0,0,9,0,0,4,3,3,1,0,0,0,0,0,0,1,0,0,0,0
+806,"4-estren-3,17-dione","4-estren-3,17-dione",Non-salt,14,1,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+807,Temazepam,Temazepam,Non-salt,2,0,0,12,0,0,1,1,2,1,1,0,0,0,0,0,1,0,0,0,0
+808,Oxycodone HCl Monohydrate,Oxycodone HCl Monohydrate,Salt,11,0,0,6,0,1,3,2,2,0,1,2,1,0,0,0,0,0,0,0,0
+809,4-Ethylmethcathinone Hydrochloride,4-Ethylmethcathinone Hydrochloride,Salt,5,0,0,6,0,1,0,0,2,0,0,0,1,0,0,0,0,0,0,0,0
+810,Tamoxifen,Tamoxifen,Salt,9,1,0,18,0,0,0,0,2,0,4,1,1,3,0,0,0,0,0,0,0
+811,ortho-Methoxy furanyl fentanyl,ortho-Methoxy furanyl fentanyl,Non-salt,8,0,0,16,0,0,1,0,0,0,0,1,1,0,0,0,1,0,0,0,0
+812,5-Fluoro-PB-22,5-Fluoro-PB-22,Non-salt,5,0,0,17,1,0,0,1,1,1,0,0,0,1,0,0,0,0,0,0,0
+813,"4-Androsten-3,17-dione","4-Androsten-3,17-dione",Non-salt,15,1,0,0,0,2,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0
+814,para-Methyl acetyl fentanyl HCl,para-Methyl acetyl fentanyl HCl,Salt,9,0,0,12,0,0,0,0,2,0,0,0,1,0,0,0,1,0,0,0,0
+815,ADB-FUBIATA,ADB-FUBIATA,Non-salt,7,0,0,14,0,0,0,1,3,1,2,0,0,0,0,0,0,0,0,0,0
+816,"3-Desoxy-3,4-methylenedioxypyrovalerone HCl","3-Desoxy-3,4-methylenedioxypyrovalerone HCl",Salt,10,0,0,6,0,1,1,1,2,0,0,1,1,0,0,0,0,0,0,0,0
+817,4-Fluoromethamphetamine HCl,4-Fluoromethamphetamine HCl,Salt,4,0,0,6,0,0,0,0,2,1,0,0,1,0,0,0,0,0,0,0,0
+818,Hydroxyzine diHCl,Hydroxyzine diHCl,Salt,9,0,0,12,0,0,0,0,2,1,1,1,2,0,0,0,0,0,0,0,0
+819,2C-E HCl,2C-E HCl,Salt,6,0,0,6,0,0,2,2,4,0,0,2,1,0,0,0,0,0,0,0,0
+820,Methenolone acetate,Methenolone acetate,Non-salt,18,1,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+821,ortho-methyl furanyl fentanyl HCl,ortho-methyl furanyl fentanyl HCl,Salt,8,0,0,16,0,0,1,0,0,0,0,0,1,0,0,0,1,0,0,0,0
+822,beta-Methyl fentanyl HCl,beta-Methyl fentanyl HCl,Salt,9,0,0,12,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0
+823,4-Methyl-alpha-ethylaminopentiophenone HCl,4-Methyl-alpha-ethylaminopentiophenone HCl,Salt,7,0,0,6,0,1,0,0,2,0,0,0,1,0,0,0,0,0,0,0,0
+824,Thiamine HCl,Thiamine HCl,Salt,5,0,0,7,0,0,2,1,3,0,1,0,0,0,0,0,0,0,0,0,0
+825,"3,4-methylenedioxydimethylamphetamine HCl","3,4-methylenedioxydimethylamphetamine HCl",Unresolved,6,0,0,6,0,0,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+826,3-Fluoroethcathinone HCl,3-Fluoroethcathinone HCl,Salt,4,0,0,6,0,1,0,1,0,1,0,0,1,0,0,0,0,0,0,0,0
+827,"d,l-3,4-MDMA HCl","d,l-3,4-MDMA HCl",Salt,5,0,0,6,0,0,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+828,N-cyclohexyl-N-methyl methylone HCl,N-cyclohexyl-N-methyl methylone HCl,Salt,10,0,0,6,0,1,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
+829,Dexamethasone,Dexamethasone,Salt,16,2,0,0,0,2,0,0,0,1,2,0,0,0,0,0,0,0,0,0,0
+830,N-Ethylpentylone HCl,N-Ethylpentylone HCl,Salt,7,0,0,6,0,1,1,1,2,0,0,2,1,0,0,0,0,0,0,0,0
