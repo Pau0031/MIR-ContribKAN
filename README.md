@@ -40,6 +40,9 @@ scripts/
   check_grad_tracking.py          self-check of the gradient-tracking formulas
   exp1_attribution_fidelity/      band-perturbation fidelity of Contribution-KAN (+ branch decomposition)
   exp2_cross_head_attribution/    independent binary head vs count head under one perturbation
+  exp3_salt_nonsalt_finetune/     SWGDRUG salt and non-salt fine-tuning
+  exp4_snapshot_mixture/          raw and solvent-removed reaction mixtures
+  exp5_multiplicity_tsne/         regional input spectra and count-class overlap
   exp_process/                    MCR-ALS reaction-monitoring case study
   row_and_digital_comparation/    paired raw-vs-digitized analysis (1000 SDBS spectra)
   swgdrug_data_process/           SWGDRUG JCAMP -> spectral matrix + SMILES pipeline
@@ -51,7 +54,15 @@ README.md
 README_zh.md
 ```
 
-`data/`, `models/` and `results/` are **not** shipped with the repository: they are created when the released files are placed as described below, and they hold every input and output of the commands in this document.
+The repository includes three files in `data/`:
+
+| File | Contents |
+|---|---|
+| [swgdrug_830_index.csv](data/swgdrug_830_index.csv) | Names, SMILES and chemical-form labels for 830 SWGDRUG records. The index contains no spectral arrays. |
+| [exp_ftir_snapshots.csv](data/exp_ftir_snapshots.csv) | 28 time-resolved FTIR spectra from one reaction experiment, used in experiment 4. |
+| [100_xps_digitized.parquet](data/100_xps_digitized.parquet) | 100 external digitized spectra with structures and functional-group labels. |
+
+Download the training corpus, evaluation set and model weights separately. Scripts write their outputs under `results/`.
 
 `zenode/` is only the staging folder for the dataset release and is **not** part of the repository.
 
@@ -76,10 +87,10 @@ Unpacking the archive gives the folder structure used in the left column of the 
 | `raw_and_digital_comparation/selected_sdbs_id_smiles.csv` | `scripts/row_and_digital_comparation/selected_sdbs_id_smiles.csv` | record of the 1,000 sampled SDBS entries |
 | `raw_and_digital_comparation/digitized_results.json` | `scripts/row_and_digital_comparation/digitized_results.json` | `plot_img and load _files_plot_histograms.ipynb` |
 | `exp_data/digitized_results.json` | `scripts/exp_process/digitized_results.json` | `MCR-PLS and Predict.ipynb` (reference spectra) |
-| `exp_data/exp_ftir_snapshots.csv` | `scripts/exp_process/exp_ftir_snapshots.csv` | `MCR-PLS and Predict.ipynb` (28 in-situ scans) |
+| `data/exp_ftir_snapshots.csv` (in this repository) | `scripts/exp_process/exp_ftir_snapshots.csv` | MCR-ALS notebook and experiment 4 |
 | `swgdrug/smiles_result.txt` | `scripts/swgdrug_data_process/smiles_result.txt` | `swgdrug_data_process.ipynb` |
 
-Only the corpus, the evaluation set and the model weights go to `data/` and `models/`. File names are kept exactly as released, so no renaming is needed anywhere.
+Place the corpus and evaluation set in `data/` and the model weights in `models/`. Keep the file names unchanged.
 
 Assuming the archive was unpacked into `zenode/` and you start in the repository root, the whole placement is:
 
@@ -89,7 +100,8 @@ cp zenode/test.parquet              data/test.parquet
 cp zenode/all.parquet               data/all.parquet
 cp zenode/model/fold_*.pt zenode/model/manifest.json models/
 cp zenode/raw_and_digital_comparation/* scripts/row_and_digital_comparation/
-cp zenode/exp_data/*                    scripts/exp_process/
+cp zenode/exp_data/digitized_results.json scripts/exp_process/
+cp data/exp_ftir_snapshots.csv           scripts/exp_process/
 cp zenode/swgdrug/smiles_result.txt     scripts/swgdrug_data_process/
 ```
 
@@ -97,6 +109,18 @@ cp zenode/swgdrug/smiles_result.txt     scripts/swgdrug_data_process/
 
 * `analyze_p_check.py` additionally compares against two evaluation runs that you generate yourself (shown in *Paired Raw-vs-Digitized Analysis* below); if those folders are absent the comparison is simply reported as `missing` and the rest still runs.
 * `swgdrug_data_process.ipynb` needs the original SWGDRUG JCAMP files. Download `https://www.swgdrug.org/IR/JCAMP_051524.zip`, extract it next to the notebook and point the notebook at the extracted folder (see *SWGDRUG Data Processing* below).
+
+### Running experiments 3–5
+
+Run these independent experiments from the repository root after `uv sync`. Each writes to its own directory under `results/`. The linked guides describe the inputs, settings and outputs.
+
+| Experiment | Required inputs | Command |
+|---|---|---|
+| [3 · SWGDRUG fine-tuning](scripts/exp3_salt_nonsalt_finetune/README.md) | Five base folds and two additional files in `data/` named `swgdrug_all830.parquet` and `swgdrug_830_form_audit.csv`. Their `sample_id` columns must match in order. | `uv run bash scripts/exp3_salt_nonsalt_finetune/run_lr_sweep.sh` |
+| [4 · Mixture stress test](scripts/exp4_snapshot_mixture/README.md) | Five base folds, manifest and 28 experimental FTIR spectra. Run the MCR-ALS notebook in `scripts/exp_process/` first to generate `resolved_solute_spectra.csv`. | `uv run python scripts/exp4_snapshot_mixture/predict_snapshot_mixture.py` |
+| [5 · Multiplicity t-SNE](scripts/exp5_multiplicity_tsne/README.md) | Only `data/test.parquet`. Uses 7,066 measured spectra from `main_test` and the bands in `ckan_specnet/regions.py`. | `uv run python scripts/exp5_multiplicity_tsne/run.py` |
+
+Experiment 3 runs four learning rates for each chemical form. The SWGDRUG notebook alone does not generate the chemical-form audit. Experiment 4 compares direct predictions before and after methanol removal. Experiment 5 saves the seven-row figure and centroid-axis statistics separately. To inspect the saved distances and overlaps, run `uv run python scripts/exp5_multiplicity_tsne/run.py --show-overlap`. The displayed Top F1 and QWK come from Table 6.
 
 ## Evaluation
 
@@ -483,7 +507,7 @@ The notebook `scripts/row_and_digital_comparation/plot_img and load _files_plot_
 contrib_mDNB/mNA/mPDA/MeOH.csv   per-scan contribution spectra C_ij * ST_j
 resolved_component_spectra.csv   the 4 resolved pure spectra (the only model input)
 resolved_concentrations.csv      concentrations recovered by MCR-ALS
-resolved_solute_spectra.csv      solvent-free per-scan mixture spectra (not fed to the model)
+resolved_solute_spectra.csv      solvent-removed per-scan mixtures used in experiment 4
 pipeline_meta.json               fit quality and the reference-spectrum data
 ```
 

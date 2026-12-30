@@ -42,6 +42,9 @@ scripts/
   check_grad_tracking.py          梯度记录公式自检
   exp1_attribution_fidelity/      Contribution-KAN 谱带扰动归因忠实度实验（含分支分解）
   exp2_cross_head_attribution/    同一扰动下独立二分类头 vs 计数头的跨头实验
+  exp3_salt_nonsalt_finetune/     SWGDRUG 盐型与非盐型分组微调
+  exp4_snapshot_mixture/          反应混合谱去除溶剂前后的预测对照
+  exp5_multiplicity_tsne/         输入光谱的 t-SNE 投影与数量类别重叠分析
   exp_process/                    MCR-ALS 反应监测试验
   row_and_digital_comparation/    原始谱 vs 数字化谱配对分析（1000 条 SDBS 光谱）
   swgdrug_data_process/           SWGDRUG JCAMP → 光谱矩阵 + SMILES 处理流程
@@ -53,7 +56,15 @@ README.md
 README_zh.md
 ```
 
-`data/`、`models/`、`results/` 三个目录**不随仓库发布**：按下一节放置发布文件时会自动创建，本文件所有命令的输入与输出都放在这三个目录里。
+仓库的 `data/` 目录包含以下三个文件。
+
+| 文件 | 内容 |
+|---|---|
+| [swgdrug_830_index.csv](data/swgdrug_830_index.csv) | 830 条 SWGDRUG 记录的名称、SMILES 和化学形态标签。索引中不含光谱数组。 |
+| [exp_ftir_snapshots.csv](data/exp_ftir_snapshots.csv) | 同一次反应实验的 28 条原位 FTIR 时序谱，供实验 4 使用。 |
+| [100_xps_digitized.parquet](data/100_xps_digitized.parquet) | 100 条外部数字化光谱及对应的分子结构和官能团标签。 |
+
+训练语料、评估集和模型权重需单独下载。各脚本将结果写入 `results/`。
 
 `zenode/` 只是数据集发布前的整理目录，**不属于仓库**。
 
@@ -78,10 +89,10 @@ https://drive.google.com/file/d/1NOPdUaeULZm5JBqszAzd2S-DfEUco3dW/view?usp=drive
 | `raw_and_digital_comparation/selected_sdbs_id_smiles.csv` | `scripts/row_and_digital_comparation/selected_sdbs_id_smiles.csv` | 1000 条抽样 SDBS 记录清单 |
 | `raw_and_digital_comparation/digitized_results.json` | `scripts/row_and_digital_comparation/digitized_results.json` | `plot_img and load _files_plot_histograms.ipynb` |
 | `exp_data/digitized_results.json` | `scripts/exp_process/digitized_results.json` | `MCR-PLS and Predict.ipynb`（参考谱） |
-| `exp_data/exp_ftir_snapshots.csv` | `scripts/exp_process/exp_ftir_snapshots.csv` | `MCR-PLS and Predict.ipynb`（28 张时序谱） |
+| `data/exp_ftir_snapshots.csv`（仓库内） | `scripts/exp_process/exp_ftir_snapshots.csv` | MCR-ALS 笔记本和实验 4 |
 | `swgdrug/smiles_result.txt` | `scripts/swgdrug_data_process/smiles_result.txt` | `swgdrug_data_process.ipynb` |
 
-只有语料、评估集和模型权重放 `data/` 与 `models/`。所有文件名保持发布时的原名，无需改名，其他见上面的对应文件存放。
+将语料和评估集放入 `data/`，模型权重放入 `models/`。保留各文件的原名。
 
 假设发布包解压到了 `zenode/`，且当前位于仓库根目录，一次性放置命令为：
 
@@ -91,7 +102,8 @@ cp zenode/test.parquet              data/test.parquet
 cp zenode/all.parquet               data/all.parquet
 cp zenode/model/fold_*.pt zenode/model/manifest.json models/
 cp zenode/raw_and_digital_comparation/* scripts/row_and_digital_comparation/
-cp zenode/exp_data/*                    scripts/exp_process/
+cp zenode/exp_data/digitized_results.json scripts/exp_process/
+cp data/exp_ftir_snapshots.csv           scripts/exp_process/
 cp zenode/swgdrug/smiles_result.txt     scripts/swgdrug_data_process/
 ```
 
@@ -99,6 +111,18 @@ cp zenode/swgdrug/smiles_result.txt     scripts/swgdrug_data_process/
 
 * `analyze_p_check.py` 还需要两次由你自己跑出来的评估结果（见下文《原始谱 vs 数字化谱配对分析》）。如果这两个目录不存在，脚本会把校验结果标为 `missing`，其余分析照常运行。
 * `swgdrug_data_process.ipynb` 需要 SWGDRUG 官方 JCAMP 原始文件：下载 `https://www.swgdrug.org/IR/JCAMP_051524.zip`，解压到 notebook 同级目录，并把 notebook 里的路径指向解压出的文件夹（见下文《SWGDRUG 数据处理》）。
+
+### 实验 3–5 的运行方法
+
+在项目根目录完成 `uv sync` 后，可单独运行以下任一实验。结果写入 `results/` 下各实验的同名目录。点击实验名称可查看输入、参数和输出说明。
+
+| 实验 | 所需输入 | 运行命令 |
+|---|---|---|
+| [3 · SWGDRUG 分组微调](scripts/exp3_salt_nonsalt_finetune/README.md) | 五折基础模型，另需在 `data/` 下准备 `swgdrug_all830.parquet` 和 `swgdrug_830_form_audit.csv`，两份文件中的 `sample_id` 须逐行一致。 | `uv run bash scripts/exp3_salt_nonsalt_finetune/run_lr_sweep.sh` |
+| [4 · 混合谱与溶剂干扰](scripts/exp4_snapshot_mixture/README.md) | 五折基础模型、模型清单及 28 条原位 FTIR 反应实验谱。先运行 `scripts/exp_process/` 中的 MCR-ALS 笔记本，生成 `resolved_solute_spectra.csv`。 | `uv run python scripts/exp4_snapshot_mixture/predict_snapshot_mixture.py` |
+| [5 · 多重度 t-SNE 分析](scripts/exp5_multiplicity_tsne/README.md) | 仅需 `data/test.parquet`。使用 `main_test` 中的 7,066 条实测谱及 `ckan_specnet/regions.py` 中的波段。 | `uv run python scripts/exp5_multiplicity_tsne/run.py` |
+
+实验 3 在盐型和非盐型两组中分别比较四种学习率。SWGDRUG 数据处理笔记本无法直接生成化学形态审计表。实验 4 比较去除甲醇前后模型对混合谱的直接预测结果。实验 5 将七行主图与质心轴统计分开保存，运行 `uv run python scripts/exp5_multiplicity_tsne/run.py --show-overlap` 可查看质心距离和重叠率。图中 Top F1 和 QWK 引自论文表 6。
 
 ## 五、模型评估
 
@@ -485,7 +509,7 @@ notebook `scripts/row_and_digital_comparation/plot_img and load _files_plot_hist
 contrib_mDNB/mNA/mPDA/MeOH.csv   各组分逐扫描贡献谱 C_ij * ST_j
 resolved_component_spectra.csv   4 张解析纯谱（模型唯一输入）
 resolved_concentrations.csv      MCR-ALS 解析出的组分浓度
-resolved_solute_spectra.csv      去除溶剂后的逐扫描混合谱（不进入模型）
+resolved_solute_spectra.csv      去除溶剂后的逐扫描混合谱，供实验 4 直接预测
 pipeline_meta.json               拟合质量与参考谱数据
 ```
 
